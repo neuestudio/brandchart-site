@@ -1,0 +1,9 @@
+{
+  "name": "brandchart-site",
+  "private": true,
+  "scripts": {
+    "build": "python3 build-pages.py",
+    "deploy:preview": "python3 build-pages.py && npx wrangler@4.100.0 pages deploy dist --project-name brandchart-site --branch preview --commit-dirty=true",
+    "deploy:live": "python3 build-pages.py && npx wrangler@4.100.0 pages deploy dist --project-name brandchart-site --branch main --commit-dirty=true"
+  }
+}

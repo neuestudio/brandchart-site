@@ -1,0 +1,581 @@
+[
+ {
+  "id": "01",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "구글 데이터센터의 전력 사용량 중 무탄소 전력과 맞춘 비중이 비슷하면, 맞추지 못한 양도 비슷할까?",
+  "title": "구글, 무탄소 전력과 맞추지 못한 사용량은 약 1.4배로 증가",
+  "support": "같은 시간·지역의 무탄소 전력과 맞춘 비중은 66%→65%로 비슷했습니다. 전체 전력 사용량은 30.6→42.4 TWh로 늘었습니다.",
+  "scope": "01 · 구글 전 세계 데이터센터 · 2024→2025년 · 시간·지역별 무탄소 전력(CFE) 매칭 · 전력 사용량(TWh)",
+  "footnote": "CFE 반올림을 ±0.5%p로 가정하면 증가율은 약 38~47%입니다. 무탄소 전력과 맞추지 못한 양과 실제 화석전력량·배출량은 서로 다른 지표입니다. 약 75%는 전년 양 유지 계산값입니다.",
+  "limitations": [
+   "CFE 반올림을 ±0.5%p로 가정하면 증가율은 약 38~47%입니다. 무탄소 전력과 맞추지 못한 양과 실제 화석전력량·배출량은 서로 다른 지표입니다. 약 75%는 전년 양 유지 계산값입니다."
+  ],
+  "sources": [
+   {
+    "label": "구글 2026 환경보고서 p.93~94",
+    "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"
+   },
+   {
+    "label": "시간별 무탄소 전력 산정 방법",
+    "url": "https://www.gstatic.com/gumdrop/sustainability/24x7-carbon-free-energy-methodologies-metrics.pdf"
+   }
+  ],
+  "page": 6
+ },
+ {
+  "id": "02",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "코스알엑스 포함 기간을 맞추면 아모레퍼시픽 매출 증가율은 얼마나 달라질까?",
+  "title": "아모레퍼시픽 매출 증가율 9.5%, 코스알엑스 포함 기간을 맞추면 4.2%",
+  "support": "코스알엑스 매출이 반영된 기간은 2024년 8개월, 2025년 12개월입니다. 취득 전 4개월의 가정 매출을 더해 비교 기간을 맞췄습니다.",
+  "scope": "02 · 아모레퍼시픽 연결매출 · 2024→2025년 · 공표 기준과 코스알엑스 포함 기간을 맞춘 기준",
+  "footnote": "코스알엑스(COSRX)는 아모레퍼시픽이 인수한 스킨케어 브랜드입니다. 사업결합 주석의 취득 전 가정 매출로 포함 기간만 맞췄습니다. 환율·가격 변화는 별도로 조정하지 않았습니다.",
+  "limitations": [
+   "코스알엑스(COSRX)는 아모레퍼시픽이 인수한 스킨케어 브랜드입니다. 사업결합 주석의 취득 전 가정 매출로 포함 기간만 맞췄습니다. 환율·가격 변화는 별도로 조정하지 않았습니다."
+  ],
+  "sources": [
+   {
+    "label": "아모레퍼시픽 2025 사업보고서",
+    "url": "https://kind.krx.co.kr/external/2026/03/18/001026/20260318004903/11011.htm"
+   },
+   {
+    "label": "연결 주석 37 · 전기 코스알엑스 사업결합",
+    "url": "https://kind.krx.co.kr/external/2026/03/18/001026/20260318004903/11011.htm"
+   }
+  ],
+  "page": 8
+ },
+ {
+  "id": "03",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "GE가 GE헬스케어 지분을 전량 매각하면, GE 이름도 사라질까?",
+  "title": "GE가 보유 지분을 모두 매각해도, GE헬스케어의 상표 사용은 이어진다",
+  "support": "GE는 2024년 말까지 잔여 지분을 전량 매각했습니다. GE헬스케어의 상표 사용 계약은 최초 10년이며, 조건에 따라 10년씩 갱신됩니다.",
+  "scope": "03 · GE헬스케어 2025 연차보고서 · GE 상표 사용 계약과 하이얼 인수 발표 대조",
+  "footnote": "GE 이름·로고의 계약상 권리를 비교했습니다. 40년에는 10년 연장 두 차례가 포함되며, 갱신·종료는 각 계약의 조건에 따릅니다.",
+  "limitations": [
+   "GE 이름·로고의 계약상 권리를 비교했습니다. 40년에는 10년 연장 두 차례가 포함되며, 갱신·종료는 각 계약의 조건에 따릅니다.",
+   "자동 검증은 행·날짜·계약 기간의 구조 검사입니다. 상표권·계약조건의 실질 해석은 원문 대조가 필요합니다."
+  ],
+  "sources": [
+   {
+    "label": "GE헬스케어 2025 연차보고서",
+    "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm"
+   },
+   {
+    "label": "상표 계약 §7.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1932393/000119312523001161/d386556dex104.htm"
+   },
+   {
+    "label": "GE베르노바 2025 위임장 p.35",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000049/gev-20250328.htm"
+   },
+   {
+    "label": "하이얼 인수 발표",
+    "url": "https://www.haier.com/global/press-events/news/20160115_142609.shtml"
+   }
+  ],
+  "page": 10
+ },
+ {
+  "id": "04",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "중국 생산 비중이 줄면 나이키 신발 생산도 여러 나라로 고르게 분산될까?",
+  "title": "나이키 신발, 중국 비중은 줄고 상위 두 나라 집중은 커졌다",
+  "support": "나이키 신발의 중국 생산 비중은 35%에서 16%로 줄었지만, 각 연도 상위 두 나라 합계는 64%에서 79%로 늘었습니다.",
+  "scope": "04 · NIKE Brand 신발 생산량 · FY2006·2011·2016·2021·2026 · 국가별 비중(%) · 5월 말 결산",
+  "footnote": "국가별 생산 비중은 공표 근삿값입니다. 상위 두 나라는 각 연도 순위로 정했으며, 5년 간격의 관측값 사이를 선으로 연결했습니다.",
+  "limitations": [
+   "국가별 생산 비중은 공표 근삿값입니다. 상위 두 나라는 각 연도 순위로 정했으며, 5년 간격의 관측값 사이를 선으로 연결했습니다."
+  ],
+  "sources": [
+   {
+    "label": "NIKE FY2006",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-06-156152/d10k.htm"
+   },
+   {
+    "label": "FY2011",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-11-194791/d10k.htm"
+   },
+   {
+    "label": "FY2016",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-16-000336/nke-5312016x10k.htm"
+   },
+   {
+    "label": "FY2021",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-21-000028/nke-20210531.htm"
+   },
+   {
+    "label": "FY2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
+   }
+  ],
+  "page": 12
+ },
+ {
+  "id": "05",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "인터파퓸의 세 브랜드 비중 상승에서 나머지 브랜드 매출 감소의 몫은 얼마일까?",
+  "title": "인터파퓸, 세 브랜드 비중 상승분의 83%는 나머지 브랜드 매출 감소 몫",
+  "support": "지미 추·코치·몽블랑 매출은 4.9% 늘었지만, 나머지 브랜드 매출은 20.5% 줄었습니다.",
+  "scope": "05 · 향수 라이선스 운영사 Interparfums SA · 2025·2026년 1~9월 · 향수 매출 · 유로 기준",
+  "footnote": "세로축은 68%부터 시작합니다. 두 매출의 적용 순서를 바꾼 계산 결과를 평균하고, 기여율은 반올림 전 값으로 계산했습니다. 가격·환율·판매량 변화가 함께 반영된 매출 기준입니다.",
+  "limitations": [
+   "세로축은 68%부터 시작합니다. 두 매출의 적용 순서를 바꾼 계산 결과를 평균하고, 기여율은 반올림 전 값으로 계산했습니다. 가격·환율·판매량 변화가 함께 반영된 매출 기준입니다."
+  ],
+  "sources": [
+   {
+    "label": "2026년 1~9월 매출 발표",
+    "url": "https://media.interparfums-finance.fr/en/pdf/press-releases/co211026-en.pdf"
+   },
+   {
+    "label": "2026 반기보고서",
+    "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/09/09/cpr03_lesechos_16165_1432559_RS_2026_VA.pdf"
+   }
+  ],
+  "page": 14
+ },
+ {
+  "id": "06",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "하얏트의 신규 편입 객실은 모두 새로 생긴 객실일까?",
+  "title": "하얏트 신규 편입 객실의 63%, 기존 호텔이 제휴처를 바꾼 결과",
+  "support": "베네치안·팔라초가 예약·회원 제휴처를 호텔그룹 IHG에서 하얏트로 바꾸면서, 기존 7,092실이 신규 편입에 포함됐습니다.",
+  "scope": "06 · 2025년 1분기 · Hyatt·IHG(인터컨티넨탈호텔그룹) 공시 · 객실 수 · 예약·회원 제휴망 변경",
+  "footnote": "신규 편입은 기존 호텔의 제휴 가입을 포함한 공시 openings 기준입니다.",
+  "limitations": [
+   "신규 편입은 기존 호텔의 제휴 가입을 포함한 공시 openings 기준입니다."
+  ],
+  "sources": [
+   {
+    "label": "Hyatt 2025 Q1",
+    "url": "https://investors.hyatt.com/news/investor-news/news-details/2025/Hyatt-Reports-First-Quarter-2025-Results/default.aspx"
+   },
+   {
+    "label": "IHG 2025 Q1",
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/results/2025/q1-trading-update/q1-trading-update-31-march-2025.pdf"
+   },
+   {
+    "label": "제휴 FAQ",
+    "url": "https://world.hyatt.com/content/gp/en/landing/the-venetian-resort.html"
+   }
+  ],
+  "page": 16
+ },
+ {
+  "id": "07",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "기한을 넘긴 보험금 지급 건은 전체 대기일수의 얼마를 차지할까?",
+  "title": "기한 넘긴 보험금 지급 건 3.14%에, 기다린 날수의 최소 35.85%가 몰렸다",
+  "support": "지급 건수는 건마다 한 번씩 세고, 대기일수는 각 건이 기다린 영업일을 합합니다. 오래 기다린 건일수록 전체 대기일수에서 차지하는 몫이 커집니다.",
+  "scope": "07 · 장기보험 공시 16개 손보사 · 직전 3개 회계연도 신계약 중 2026년 상반기 청구·지급심사 완료 지급 건",
+  "footnote": "지급 완료 건 기준(미결·부지급 제외). 공시된 기한 내 지급 일수와 기한 초과 일수로 하한을 계산하고 소수 둘째 자리까지 내렸습니다. 회사별 하한은 서비스 품질 순위와 구분합니다. 예별손보는 MG손보 이관 계약 기준입니다.",
+  "limitations": [
+   "지급 완료 건 기준(미결·부지급 제외). 공시된 기한 내 지급 일수와 기한 초과 일수로 하한을 계산하고 소수 둘째 자리까지 내렸습니다. 회사별 하한은 서비스 품질 순위와 구분합니다. 예별손보는 MG손보 이관 계약 기준입니다."
+  ],
+  "sources": [
+   {
+    "label": "손해보험협회 · 보험금 지급 기간",
+    "url": "https://consumer.knia.or.kr/disclosure/item/08.do"
+   },
+   {
+    "label": "지급 건수·공시 대상",
+    "url": "https://consumer.knia.or.kr/disclosure/item/07.do"
+   }
+  ],
+  "page": 18
+ },
+ {
+  "id": "08",
+  "axis": "brand",
+  "axisLabel": "기업·브랜드",
+  "question": "허용 지연시간에 따라 항공사 순위가 바뀔까?",
+  "title": "KLM·라이언에어 도착확인율, 허용 지연시간에 따라 순서가 바뀐다",
+  "support": "14개 항공사를 같은 지연 기준으로 비교했습니다. 이 중 11개사는 15분과 2시간 기준 사이에서 순위가 3계단 이상 달라집니다.",
+  "scope": "08 · 2025년 · 영국 CAA 집계 공항 도착 정기편 · 항공사명별 집계·계열사 미통합 · 1만 편 이상 14개사",
+  "footnote": "분모에는 취소편과 예정 게이트 도착시각 정보가 없는 실제 운항편도 포함합니다. 취소는 예정 출발 24시간 미만 전이나 출발 이후 통지된 비운항입니다. 각사의 실제 노선·공항 구성 기준입니다.",
+  "limitations": [
+   "분모에는 취소편과 예정 게이트 도착시각 정보가 없는 실제 운항편도 포함합니다. 취소는 예정 출발 24시간 미만 전이나 출발 이후 통지된 비운항입니다. 각사의 실제 노선·공항 구성 기준입니다."
+  ],
+  "sources": [
+   {
+    "label": "CAA · 2025 정시성 통계",
+    "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2025/"
+   }
+  ],
+  "page": 20
+ },
+ {
+  "id": "09",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "공항철도는 대기까지 더해도 직통열차가 먼저 도착할까?",
+  "title": "공항철도, 10시 1분에는 직통이 먼저·10시 10분에는 일반이 먼저",
+  "support": "평일 인천공항 T1에서 탑승 준비를 마친 시각에 따라, 대기까지 더해 서울역에 먼저 도착하는 열차가 달라집니다.",
+  "scope": "09 · 인천공항 T1→서울역 · 2026.10.23 시행 시간표 · 두 장면은 같은 실제 시각 척도",
+  "footnote": "준비 시각보다 늦게 출발하는 열차만 비교합니다. 비율은 1분 간격의 준비 시각 기준이며, 시간표상 대기·운행 시간만 계산했습니다(승강장 이동·혼잡·지연 제외).",
+  "limitations": [
+   "준비 시각보다 늦게 출발하는 열차만 비교합니다. 비율은 1분 간격의 준비 시각 기준이며, 시간표상 대기·운행 시간만 계산했습니다(승강장 이동·혼잡·지연 제외)."
+  ],
+  "sources": [
+   {
+    "label": "공항철도 · 2026.10.23 시행 시간표",
+    "url": "https://www.airportrailroad.com/static/file/%EC%97%B4%EC%B0%A8%EC%8B%9C%EA%B0%81%ED%91%9C_261023.xlsx"
+   }
+  ],
+  "page": 23
+ },
+ {
+  "id": "10",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "가장 가까운 호커센터도 같은 날 쉬는 곳은 싱가포르에 몇 곳일까?",
+  "title": "싱가포르 호커센터, 가장 가까운 센터도 함께 쉬는 곳은 최소 19곳",
+  "support": "음식점이 모인 호커센터 가운데, 케분바루의 두 센터는 91m 떨어져 있지만 2026년 공개 일정상 전체 휴무가 9일 겹칩니다.",
+  "scope": "10 · 음식 점포가 있는 센터 중 연중 폐쇄 제외 119곳 · 2026년 예정표(10.19 갱신) · 10.25 수집 · 직선거리",
+  "footnote": "센터 전체의 휴무가 확정된 공개 일정과 센터 간 직선거리로 집계했습니다. 개별 점포의 영업 여부와 실제 보행 거리는 현장 조건에 따라 달라집니다.",
+  "limitations": [
+   "센터 전체의 휴무가 확정된 공개 일정과 센터 간 직선거리로 집계했습니다. 개별 점포의 영업 여부와 실제 보행 거리는 현장 조건에 따라 달라집니다."
+  ],
+  "sources": [
+   {
+    "label": "싱가포르 NEA · 2026 호커센터 휴무·좌표",
+    "url": "https://data.gov.sg/datasets/d_bda4baa634dd1cc7a6c7cad5f19e2d68/view"
+   }
+  ],
+  "page": 25
+ },
+ {
+  "id": "11",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "강원 방문율이 높은 거주국·지역은 제주 방문율도 높을까?",
+  "title": "강원 방문율이 전체의 3배 이상인 동남아 4개 거주국, 제주는 전체보다 낮다",
+  "support": "말레이시아·인도네시아·필리핀·베트남 거주 응답자의 강원 방문율은 전체의 3.2~5.9배지만, 제주 방문율은 전체의 0.1~0.4배입니다.",
+  "scope": "11 · 2025 외래관광객조사 · 방한 응답자의 19개 거주국·지역 × 방문율 상위 6개 시·도 · 집단 방문율 ÷ 전체 방문율",
+  "footnote": "15세 이상·90일 이하 체류 방한객의 가중 방문율·복수응답(전체 n=16,110). 전체에는 중동·기타 거주국·지역도 포함합니다. 도표는 추정 방문율 기준이며 오차범위는 생략했습니다.",
+  "limitations": [
+   "15세 이상·90일 이하 체류 방한객의 가중 방문율·복수응답(전체 n=16,110). 전체에는 중동·기타 거주국·지역도 포함합니다. 도표는 추정 방문율 기준이며 오차범위는 생략했습니다."
+  ],
+  "sources": [
+   {
+    "label": "문화체육관광부·한국문화관광연구원",
+    "url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?bcIdx=310767&cbIdx=1127"
+   },
+   {
+    "label": "2025 외래관광객조사 표 3-71(p.205), 2026.7.28 수정본",
+    "url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?bcIdx=310767&cbIdx=1127"
+   }
+  ],
+  "page": 27
+ },
+ {
+  "id": "12",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "도쿄·오사카·교토의 숙박 비중은 외국인과 일본인이 같을까?",
+  "title": "일본 도쿄·오사카·교토 숙박 비중, 외국인 57%·일본인 20%",
+  "support": "도쿄도·오사카부·교토부의 숙박을 외국인·일본인 각각의 전국 합계와 비교했습니다. 두 선은 외국인 숙박이 많은 지역부터 같은 순서로 합산했습니다.",
+  "scope": "12 · 2025년 · 일본 47개 도도부현 · 소규모 숙박시설 포함 · 숙박 연인원 비중(%)",
+  "footnote": "숙박 연인원은 매일의 숙박 인원 합계입니다. ‘외국인·일본인’은 관광청 분류로, 주소 기준이 원칙이며 응답이 어려운 시설은 국적 기준을 허용합니다.",
+  "limitations": [
+   "숙박 연인원은 매일의 숙박 인원 합계입니다. ‘외국인·일본인’은 관광청 분류로, 주소 기준이 원칙이며 응답이 어려운 시설은 국적 기준을 허용합니다."
+  ],
+  "sources": [
+   {
+    "label": "일본 관광청 · 2025 숙박통계 확정치",
+    "url": "https://www.mlit.go.jp/kankocho/content/002026762.xlsx"
+   }
+  ],
+  "page": 29
+ },
+ {
+  "id": "13",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "대전 빵축제 주말, 제과점 결제 건수 증가분에서 외지인 몫은 얼마일까?",
+  "title": "대전 빵축제 주말 늘어난 제과점 결제 건수, 67~71%는 외지인 몫",
+  "support": "축제 주말 전체 결제 건수의 외지인 비중은 50.6%였습니다. 일주일 전·후 어느 주말과 비교해도 증가분에서 외지인이 차지하는 몫은 이 비중보다 높았습니다.",
+  "scope": "13 · 신한카드 공개 집계 · 대전시 제과점 · 2024년 축제 전·중·후 주말 · 결제 건수",
+  "footnote": "내지인·외지인은 신한카드가 공개한 분류를 따릅니다(세부 분류 기준 미공개). 전후 각 한 주말과의 비교이며, 축제 외 요인은 보정하지 않았습니다.",
+  "limitations": [
+   "내지인·외지인은 신한카드가 공개한 분류를 따릅니다(세부 분류 기준 미공개). 전후 각 한 주말과의 비교이며, 축제 외 요인은 보정하지 않았습니다."
+  ],
+  "sources": [
+   {
+    "label": "신한카드 DataBada · 대전 빵축제",
+    "url": "https://databada.shinhancard.com/cmnt/uses/detl/94"
+   },
+   {
+    "label": "분석글 발행: 2024.12",
+    "url": "https://databada.shinhancard.com/cmnt/uses/detl/94"
+   }
+  ],
+  "page": 31
+ },
+ {
+  "id": "14",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "수원의 취업자와 진료비는 도시 경계를 넘어 어느 방향으로 흐를까?",
+  "title": "수원, 일하러 나가는 쪽이 더 많고 진료비는 들어오는 쪽이 더 크다",
+  "support": "취업자 순유출 규모는 경기 1위, 진료비 순유입 규모는 2위입니다.",
+  "scope": "14 · 경기도 31개 시·군 · 고용 2024년 하반기 / 진료비 2024년 연간 · 공표값의 절대규모 비교",
+  "footnote": "고용은 천 명 단위의 표본추정치입니다. 진료비는 건강보험·의료급여 및 약국을 포함한 금액입니다(비급여 제외). 순위는 취업자 수와 진료비 각각의 순액 규모 기준입니다. 진료비는 거주지와 의료기관 소재지로 구분했으며, 점 크기는 강조용입니다.",
+  "limitations": [
+   "고용은 천 명 단위의 표본추정치입니다. 진료비는 건강보험·의료급여 및 약국을 포함한 금액입니다(비급여 제외). 순위는 취업자 수와 진료비 각각의 순액 규모 기준입니다. 진료비는 거주지와 의료기관 소재지로 구분했으며, 점 크기는 강조용입니다."
+  ],
+  "sources": [
+   {
+    "label": "통계청 · 2024년 하반기 지역별고용조사",
+    "url": "https://mods.go.kr/boardDownload.es?bid=211&list_no=435137&seq=1"
+   },
+   {
+    "label": "건보공단 · 2024 지역별 의료이용 통계연보",
+    "url": "https://www.nhis.or.kr/nhis/together/wbhaec06900m01.do?mode=view&articleNo=11006399"
+   }
+  ],
+  "page": 33
+ },
+ {
+  "id": "15",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "한국의 주택자산은 캐나다보다 클까?",
+  "title": "한국 주택자산 총액은 캐나다의 80%, 주거용 부속토지는 106%",
+  "support": "주택에 딸린 토지가 전체 주택자산에서 차지하는 비중은 한국 65.6%, 캐나다 49.7%입니다.",
+  "scope": "15 · 2025년 말 · 한국 잠정치 · 주거용 건물+부속토지 · 1 CAD = 1,054.79원",
+  "footnote": "같은 연말의 주거용 건물·부속토지를 비교한 두 나라 사례입니다. 교차환율: 2025.12.31 Banque de France. 비교 단위는 국민계정상 국가 전체의 주택자산 추정 총액입니다.",
+  "limitations": [
+   "같은 연말의 주거용 건물·부속토지를 비교한 두 나라 사례입니다. 교차환율: 2025.12.31 Banque de France. 비교 단위는 국민계정상 국가 전체의 주택자산 추정 총액입니다.",
+   "두 나라의 사례 비교이며 국가 전체의 순위나 세계 대표 표본이 아닙니다."
+  ],
+  "sources": [
+   {
+    "label": "한국은행",
+    "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11063055"
+   },
+   {
+    "label": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610058001&pickMembers%5B0%5D=2.2&pickMembers%5B1%5D=3.1"
+   },
+   {
+    "label": "연말 환율",
+    "url": "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2025-12-31"
+   }
+  ],
+  "page": 35
+ },
+ {
+  "id": "16",
+  "axis": "place",
+  "axisLabel": "도시·장소",
+  "question": "광주 자동차의 전체 생산과 생산 증가분에서 GGM의 몫은 얼마나 다를까?",
+  "title": "GGM의 광주 자동차 생산 비중은 10%, 생산 증가분 비중은 39%",
+  "support": "광주글로벌모터스(GGM)의 생산은 5,371대 늘었습니다. 기아는 신규 EV5 14,714대가 더해졌지만, 기존 차종은 6,228대 줄었습니다.",
+  "scope": "16 · 기아 오토랜드 광주·GGM · 2024→2025년 생산 대수",
+  "footnote": "기아 오토랜드 광주와 GGM의 실제 생산량을 합산하고, 두 해의 생산 대수 차이를 사업장·차종별로 나눴습니다.",
+  "limitations": [
+   "기아 오토랜드 광주와 GGM의 실제 생산량을 합산하고, 두 해의 생산 대수 차이를 사업장·차종별로 나눴습니다."
+  ],
+  "sources": [
+   {
+    "label": "GGM",
+    "url": "http://www.ggmotors.com/index.do?contentId=cf2025ecaf9d2d839a613a7be5486e01dfd8db64b0c8bd551dec7bd46b17438c&wr_id=139&command=view"
+   },
+   {
+    "label": "뉴시스 기아",
+    "url": "https://www.newsis.com/view/NISX20260106_0003466822"
+   },
+   {
+    "label": "전자신문(2025)",
+    "url": "https://www.etnews.com/20250114000160"
+   },
+   {
+    "label": "뉴시스 광주",
+    "url": "https://www.newsis.com/view/NISX20260109_0003471798"
+   }
+  ],
+  "page": 37
+ },
+ {
+  "id": "17",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "〈중증외상센터〉·〈폭싹 속았수다〉의 6주차 Top 10 포함 국가·지역 수는 비슷할까?",
+  "title": "〈중증외상센터〉·〈폭싹 속았수다〉, 6주차 Top 10 포함 국가·지역은 각각 9개와 37개",
+  "support": "〈중증외상센터〉의 Top 10 포함 국가·지역 수는 2주차 이후 줄었고, 〈폭싹 속았수다〉는 3~6주차에 매주 37~42개 국가·지역의 Top 10에 들었습니다.",
+  "scope": "17 · 2025년 1분기 편성작 5편 · 첫 공개 주부터 6주 · 넷플릭스 TV Top 10, 93개 국가·지역",
+  "footnote": "넷플릭스 공식 2025년 한국 콘텐츠 편성표의 1분기 시리즈 5편 전부입니다. 첫 공개 주부터 주별 Top 10 포함 국가·지역 수를 비교했습니다. 1주차는 2~3일 관측, 0은 Top 10 미포함입니다.",
+  "limitations": [
+   "넷플릭스 공식 2025년 한국 콘텐츠 편성표의 1분기 시리즈 5편 전부입니다. 첫 공개 주부터 주별 Top 10 포함 국가·지역 수를 비교했습니다. 1주차는 2~3일 관측, 0은 Top 10 미포함입니다."
+  ],
+  "sources": [
+   {
+    "label": "국가·지역별 Top 10 주간 자료",
+    "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+   },
+   {
+    "label": "Next on Netflix Korea 2025",
+    "url": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+   }
+  ],
+  "page": 40
+ },
+ {
+  "id": "18",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "프로야구, 평균 관중이 비슷한 구단은 경기별 관중도 비슷할까?",
+  "title": "프로야구 KIA·SSG 평균 관중은 약 173명 차이, 중앙값은 3,289명 차이",
+  "support": "관중 수를 적은 순서로 놓았을 때 가운데 값은 KIA 20,500명, SSG 17,211명입니다. KIA는 홈 73경기 중 38경기에서 20,500명을 기록했습니다.",
+  "scope": "18 · 2026 KBO 정규시즌 · KIA 73경기·SSG 71경기 · 홈 관중 수(명)",
+  "footnote": "평균 관중이 비슷한 두 구단의 경기별 실제 관중 수를 비교했습니다. 구장 정원·상대 팀·요일은 보정하지 않았습니다.",
+  "limitations": [
+   "평균 관중이 비슷한 두 구단의 경기별 실제 관중 수를 비교했습니다. 구장 정원·상대 팀·요일은 보정하지 않았습니다."
+  ],
+  "sources": [
+   {
+    "label": "KBO · 2026 경기별 관중 기록",
+    "url": "https://www.koreabaseball.com/Record/Crowd/GraphDaily.aspx"
+   }
+  ],
+  "page": 42
+ },
+ {
+  "id": "19",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "한국 극장의 외국영화 관객 증가세는 매출 상위작을 빼도 유지될까?",
+  "title": "한국 극장의 외국영화 관객 21% 증가, 매출 상위 10편을 빼면 약 5% 증가",
+  "support": "한국영화 관객은 전체 39.0% 감소, 매출 상위 10편을 제외해도 22.2% 감소했습니다. 외국영화와 한국영화는 제외 전후 모두 증감 방향이 다릅니다.",
+  "scope": "19 · 2024→2025년 · 한국영화·외국영화 각각의 매출 상위작 제외 · 관객 수",
+  "footnote": "상위작은 각 연도의 매출 순위로 따로 선정했습니다. 각 연도에서 해당 작품을 제외한 나머지 관객 수를 비교했습니다.",
+  "limitations": [
+   "상위작은 각 연도의 매출 순위로 따로 선정했습니다. 각 연도에서 해당 작품을 제외한 나머지 관객 수를 비교했습니다."
+  ],
+  "sources": [
+   {
+    "label": "영진위 2025 결산",
+    "url": "https://kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=71603"
+   },
+   {
+    "label": "2024 결산",
+    "url": "https://www.kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=67982"
+   }
+  ],
+  "page": 44
+ },
+ {
+  "id": "20",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "연초 상위 20곡 중 몇 곡이 26주 내내 20위권을 지켰을까?",
+  "title": "연초 상위 20곡 중 5곡은 26주 내내 20위권을 지켰다",
+  "support": "연초 상위 20곡의 목록을 고정해 26주간 추적했습니다. 같은 기간 내내 200위권에 머문 곡은 17곡입니다.",
+  "scope": "20 · 써클차트 디지털차트 · 한국 내 이용 기준 · 2026년 1~26주(2025.12.28~2026.6.27) · 원자료 재확인 2026.10.28(KST)",
+  "footnote": "다운로드·스트리밍·BGM·V컬러링을 가중 합산하며 해외 곡도 포함합니다. ‘200위 밖’은 해당 주 공개 차트에 없는 경우입니다.",
+  "limitations": [
+   "다운로드·스트리밍·BGM·V컬러링을 가중 합산하며 해외 곡도 포함합니다. ‘200위 밖’은 해당 주 공개 차트에 없는 경우입니다."
+  ],
+  "sources": [
+   {
+    "label": "써클차트 · 한국 디지털차트 1~26주",
+    "url": "https://circlechart.net/page_chart/onoff.circle?serviceGbn=ALL&termGbn=week&hitYear=2026&targetTime=01&yearTime=3"
+   }
+  ],
+  "page": 46
+ },
+ {
+  "id": "21",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "한국 내 공연 예매 1매당 판매액 상승분에서 장르별 예매 비중 변화의 몫은 얼마일까?",
+  "title": "한국 내 공연 예매 1매당 판매액 상승분, 45%는 장르별 예매 비중 변화",
+  "support": "1매당 판매액이 높은 대중음악의 예매 비중은 28.5%에서 30.8%로 커졌습니다. 장르 구성 효과에는 다른 장르의 비중 변화도 함께 반영됩니다.",
+  "scope": "21 · 2024·2025년 공연일 기준 · 9개 장르를 7개 묶음으로 집계 · 2026.2.2 추출본",
+  "footnote": "무료 발권·내한 공연을 포함하며, 두 해 평균 가중치로 변화분을 나눴습니다. 장르 묶음 안의 1매당 판매액 변화에는 작품·좌석·할인 구성의 변화도 함께 반영됩니다.",
+  "limitations": [
+   "무료 발권·내한 공연을 포함하며, 두 해 평균 가중치로 변화분을 나눴습니다. 장르 묶음 안의 1매당 판매액 변화에는 작품·좌석·할인 구성의 변화도 함께 반영됩니다."
+  ],
+  "sources": [
+   {
+    "label": "KOPIS · 2025 공연시장 티켓판매 현황",
+    "url": "https://www.gokams.or.kr/DATA/GO/2025%eb%85%84%20%ea%b3%b5%ec%97%b0%ec%8b%9c%ec%9e%a5%20%ed%8b%b0%ec%bc%93%ed%8c%90%eb%a7%a4%20%ed%98%84%ed%99%a9%20%eb%b6%84%ec%84%9d%20%eb%b3%b4%ea%b3%a0%ec%84%9c(0).pdf"
+   }
+  ],
+  "page": 48
+ },
+ {
+  "id": "22",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "불닭은 같은 맛 이름이면 제조사 맵기 표시도 같을까?",
+  "title": "불닭 하바네로 라임 맵기 표시, 감자칩은 1단계·라면은 4단계",
+  "support": "불닭 미국 공식 카탈로그에서 여러 상품에 쓰인 맛 이름 11개 중 5개는 제품별 맵기 표시가 달랐습니다.",
+  "scope": "22 · 2026.10.24 · 불닭 미국 공식 카탈로그 전체 46개 항목 · 제조사 맵기 표시 1~5단계",
+  "footnote": "포장 형태가 다른 상품은 별도 항목입니다. 1~5단계는 제조사가 정한 맵기 순서를 나타내는 등급입니다.",
+  "limitations": [
+   "포장 형태가 다른 상품은 별도 항목입니다. 1~5단계는 제조사가 정한 맵기 순서를 나타내는 등급입니다."
+  ],
+  "sources": [
+   {
+    "label": "삼양식품 · 불닭 미국 공식 카탈로그",
+    "url": "https://buldak.com/us/product/"
+   }
+  ],
+  "page": 50
+ },
+ {
+  "id": "23",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "선정한 한국 제작 게임 6편에서, 한국어 리뷰 긍정률은 나머지 언어 전체보다 높을까?",
+  "title": "스팀 한국어 리뷰 긍정률, 6편 중 5편이 나머지 언어 전체보다 높다",
+  "support": "〈라이브러리 오브 루이나〉는 한국어 리뷰 긍정률이 나머지 언어 전체보다 4.7%p 낮았습니다. 일본어 긍정률은 6편 모두 일본어를 뺀 전체보다 낮았습니다.",
+  "scope": "23 · 한국 제작 게임 6편 고정 사례 · 스팀 구매 리뷰 · 2026.10.23(UTC) 작성분까지",
+  "footnote": "선정한 한국 제작 게임 6편의 사례 비교입니다. 각 언어를 뺀 나머지 언어 전체와 비교했습니다. 언어는 리뷰 작성 언어 기준이며, 2026.10.28(KST) API 응답 42건을 사용했습니다.",
+  "limitations": [
+   "선정한 한국 제작 게임 6편의 사례 비교입니다. 각 언어를 뺀 나머지 언어 전체와 비교했습니다. 언어는 리뷰 작성 언어 기준이며, 2026.10.28(KST) API 응답 42건을 사용했습니다.",
+   "선정한 6편의 사례 결과이며 한국 게임 전체를 대표하도록 설계한 표본은 아닙니다."
+  ],
+  "sources": [
+   {
+    "label": "스팀 API 문서",
+    "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService"
+   },
+   {
+    "label": "집계 조회 예시",
+    "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1147560%2C%22languages%22%3A%5B%22all%22%5D%2C%22filter%22%3A1%2C%22review_type%22%3A0%2C%22purchase_type%22%3A0%2C%22num_per_page%22%3A1%2C%22filter_offtopic_activity%22%3Atrue%2C%22date_range_start%22%3A1%2C%22date_range_end%22%3A1792799999%7D"
+   }
+  ],
+  "page": 52
+ },
+ {
+  "id": "24",
+  "axis": "culture",
+  "axisLabel": "K컬처",
+  "question": "외국 문자에 대한 인상은 연령마다 다른데, 안내 표기 선호도 다를까?",
+  "title": "외국 문자 표기에 대한 인상은 연령별로 달라도, 공공 안내에서는 한글·영어 병기를 선호",
+  "support": "‘세련되다’와 ‘어렵다’ 응답은 연령대별로 차이가 나지만, 한글·영어 병기 선호는 모든 연령대에서 약 64~67%입니다.",
+  "scope": "24 · 2025년 9~10월 · 한국 20~69세 5,000명 · 연령별 n=785~1,199 · 가중 응답 비율(%)",
+  "footnote": "인상과 안내 선호를 각각 물은 별도 문항입니다. 같은 조사 시점의 연령집단별 응답 비율을 문항별로 비교했습니다.",
+  "limitations": [
+   "인상과 안내 선호를 각각 물은 별도 문항입니다. 같은 조사 시점의 연령집단별 응답 비율을 문항별로 비교했습니다."
+  ],
+  "sources": [
+   {
+    "label": "국립국어원 · 2025 국민의 언어 의식 조사",
+    "url": "https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=45&pageIndex=1&report_seq=1209&searchOrder="
+   }
+  ],
+  "page": 54
+ }
+]

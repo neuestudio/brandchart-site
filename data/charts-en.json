@@ -1,0 +1,578 @@
+[
+ {
+  "id": "01",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "Does a similar carbon-free matching share mean similar unmatched electricity use at Google’s data centers?",
+  "title": "Google: electricity unmatched with carbon-free energy reached about 1.4× its 2024 level",
+  "support": "The share matched in the same hour and region was 66% → 65%; total electricity use rose from 30.6 to 42.4 TWh.",
+  "scope": "01 · Google data centers worldwide · 2024 → 2025 · Hourly, regional carbon-free energy (CFE) matching · Electricity use (TWh)",
+  "footnote": "Assuming CFE rounding of ±0.5 pp, unmatched electricity use increased by about 38–47%. Unmatched electricity use, fossil-fuel electricity use and emissions are distinct measures. About 75% is the calculated share that holds unmatched use at the prior-year level.",
+  "sources": [
+   {
+    "label": "Google 2026 Environmental Report, pp. 93–94",
+    "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"
+   },
+   {
+    "label": "Hourly CFE method",
+    "url": "https://www.gstatic.com/gumdrop/sustainability/24x7-carbon-free-energy-methodologies-metrics.pdf"
+   }
+  ],
+  "page": 6,
+  "limitations": [
+   "Assuming CFE rounding of ±0.5 pp, unmatched electricity use increased by about 38–47%. Unmatched electricity use, fossil-fuel electricity use and emissions are distinct measures. About 75% is the calculated share that holds unmatched use at the prior-year level."
+  ]
+ },
+ {
+  "id": "02",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "How does Amorepacific’s revenue growth change when COSRX consolidation periods are aligned?",
+  "title": "Amorepacific revenue growth: 9.5% reported, 4.2% with COSRX periods aligned",
+  "support": "COSRX was consolidated for 8 months in 2024 and 12 in 2025. We add pro forma revenue for the 4 pre-acquisition months.",
+  "scope": "02 · Amorepacific consolidated revenue · 2024 → 2025 · Reported vs. aligned COSRX consolidation periods",
+  "footnote": "COSRX is a skincare brand acquired by Amorepacific. We align consolidation periods using pre-acquisition pro forma revenue from the business-combination note. Exchange-rate and price changes are not separately adjusted.",
+  "sources": [
+   {
+    "label": "Amorepacific 2025 Business Report",
+    "url": "https://kind.krx.co.kr/external/2026/03/18/001026/20260318004903/11011.htm"
+   },
+   {
+    "label": "Consolidated note 37 · Prior-year COSRX acquisition",
+    "url": "https://kind.krx.co.kr/external/2026/03/18/001026/20260318004903/11011.htm"
+   }
+  ],
+  "page": 8,
+  "limitations": [
+   "COSRX is a skincare brand acquired by Amorepacific. We align consolidation periods using pre-acquisition pro forma revenue from the business-combination note. Exchange-rate and price changes are not separately adjusted."
+  ]
+ },
+ {
+  "id": "03",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "After GE sold its entire stake in GE HealthCare, did the GE name disappear?",
+  "title": "GE sold its entire stake; GE HealthCare still uses the GE trademark",
+  "support": "GE sold its remaining stake by end-2024. GE HealthCare has an initial 10-year trademark license, with conditional 10-year renewals.",
+  "scope": "03 · GE HealthCare 2025 Annual Report · GE trademark agreements compared with Haier acquisition announcement",
+  "footnote": "Contractual rights to the GE name and logo are compared. The 40-year term includes two 10-year extensions; renewal and termination follow each agreement’s conditions.",
+  "sources": [
+   {
+    "label": "GE HealthCare 2025 Annual Report",
+    "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm"
+   },
+   {
+    "label": "Trademark license §7.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1932393/000119312523001161/d386556dex104.htm"
+   },
+   {
+    "label": "GE Vernova 2025 Proxy, p. 35",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000049/gev-20250328.htm"
+   },
+   {
+    "label": "Haier acquisition release",
+    "url": "https://www.haier.com/global/press-events/news/20160115_142609.shtml"
+   }
+  ],
+  "page": 10,
+  "limitations": [
+   "Contractual rights to the GE name and logo are compared. The 40-year term includes two 10-year extensions; renewal and termination follow each agreement’s conditions."
+  ]
+ },
+ {
+  "id": "04",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "As China’s share falls, does Nike footwear production spread more evenly across countries?",
+  "title": "Nike footwear: China’s share fell as the top two countries gained",
+  "support": "China’s share of Nike footwear production fell from 35% to 16%. The combined share of the top two countries in each year rose from 64% to 79%.",
+  "scope": "04 · NIKE Brand footwear production · FY2006, 2011, 2016, 2021, 2026 · Country shares (%) · Fiscal year ends in May",
+  "footnote": "Published approximate production shares. The top two countries are selected separately for each year. Lines connect observations at five-year intervals.",
+  "sources": [
+   {
+    "label": "NIKE FY2006",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-06-156152/d10k.htm"
+   },
+   {
+    "label": "FY2011",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-11-194791/d10k.htm"
+   },
+   {
+    "label": "FY2016",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-16-000336/nke-5312016x10k.htm"
+   },
+   {
+    "label": "FY2021",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-21-000028/nke-20210531.htm"
+   },
+   {
+    "label": "FY2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
+   }
+  ],
+  "page": 12,
+  "limitations": [
+   "Published approximate production shares. The top two countries are selected separately for each year. Lines connect observations at five-year intervals."
+  ]
+ },
+ {
+  "id": "05",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "How much of the three brands’ rising revenue share at Interparfums comes from other brands’ declining revenue?",
+  "title": "Interparfums: other brands’ falling revenue explains 83% of the three brands’ share gain",
+  "support": "Revenue of Jimmy Choo, Coach and Montblanc rose 4.9%, while revenue of the remaining brands fell 20.5%.",
+  "scope": "05 · Fragrance licensee Interparfums SA · Jan–Sep 2025 and 2026 · Fragrance revenue · EUR",
+  "footnote": "The share axis starts at 68%. Results average the two orders of applying the revenue changes; contributions use unrounded values. Revenue reflects changes in prices, exchange rates and volumes together.",
+  "sources": [
+   {
+    "label": "Jan–Sep 2026 revenue release",
+    "url": "https://media.interparfums-finance.fr/en/pdf/press-releases/co211026-en.pdf"
+   },
+   {
+    "label": "2026 Half-Year Report",
+    "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/09/09/cpr03_lesechos_16165_1432559_RS_2026_VA.pdf"
+   }
+  ],
+  "page": 14,
+  "limitations": [
+   "The share axis starts at 68%. Results average the two orders of applying the revenue changes; contributions use unrounded values. Revenue reflects changes in prices, exchange rates and volumes together."
+  ]
+ },
+ {
+  "id": "06",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "Are all rooms added to Hyatt’s network newly built?",
+  "title": "63% of Hyatt’s added rooms came from existing hotels switching partners",
+  "support": "The Venetian and The Palazzo switched their booking and loyalty affiliation from IHG to Hyatt. Their 7,092 existing rooms were counted as additions to Hyatt’s network.",
+  "scope": "06 · Q1 2025 · Hyatt and IHG (InterContinental Hotels Group) disclosures · Room counts · Booking and loyalty networks",
+  "footnote": "Additions follow the disclosed “openings” measure, which includes existing hotels joining the network.",
+  "sources": [
+   {
+    "label": "Hyatt 2025 Q1",
+    "url": "https://investors.hyatt.com/news/investor-news/news-details/2025/Hyatt-Reports-First-Quarter-2025-Results/default.aspx"
+   },
+   {
+    "label": "IHG 2025 Q1",
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/results/2025/q1-trading-update/q1-trading-update-31-march-2025.pdf"
+   },
+   {
+    "label": "Partnership FAQ",
+    "url": "https://world.hyatt.com/content/gp/en/landing/the-venetian-resort.html"
+   }
+  ],
+  "page": 16,
+  "limitations": [
+   "Additions follow the disclosed “openings” measure, which includes existing hotels joining the network."
+  ]
+ },
+ {
+  "id": "07",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "What share of all waiting days comes from insurance claims paid after the deadline?",
+  "title": "Late-paid claims: 3.14% of cases, at least 35.85% of waiting days",
+  "support": "Each claim counts once, but waiting days add up across claims. The longer a claim takes, the greater its share of total waiting days.",
+  "scope": "07 · Long-term insurance disclosures, 16 non-life insurers · Paid claims filed and reviewed in H1 2026, on policies newly written in the preceding 3 fiscal years",
+  "footnote": "Paid claims only; pending and denied claims excluded. Lower bounds are calculated from disclosed on-time payment days and overdue days, then rounded down to two decimal places. They are distinct from service-quality rankings. YEBYEOL covers contracts transferred from MG Insurance.",
+  "sources": [
+   {
+    "label": "KNIA · Payment time",
+    "url": "https://consumer.knia.or.kr/disclosure/item/08.do"
+   },
+   {
+    "label": "Claim counts and disclosure scope",
+    "url": "https://consumer.knia.or.kr/disclosure/item/07.do"
+   }
+  ],
+  "page": 18,
+  "limitations": [
+   "Paid claims only; pending and denied claims excluded. Lower bounds are calculated from disclosed on-time payment days and overdue days, then rounded down to two decimal places. They are distinct from service-quality rankings. YEBYEOL covers contracts transferred from MG Insurance."
+  ]
+ },
+ {
+  "id": "08",
+  "axis": "brand",
+  "axisLabel": "Companies & Brands",
+  "question": "Do airline rankings change with the allowed delay?",
+  "title": "KLM vs Ryanair: recorded-arrival rankings reverse with the delay limit",
+  "support": "The same delay thresholds are applied to 14 airlines. Between the 15-minute and 2-hour thresholds, 11 move at least 3 places in the ranking.",
+  "scope": "08 · 2025 · Scheduled arrivals at UK airports covered by the CAA · Separate airline names, no group consolidation · 14 airlines with at least 10,000 flights",
+  "footnote": "The denominator includes canceled flights and operated flights without scheduled gate-arrival times. A cancellation is a non-operation notified less than 24 hours before scheduled departure or after scheduled departure. Each airline’s actual route and airport mix is used.",
+  "sources": [
+   {
+    "label": "CAA · 2025 punctuality statistics",
+    "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2025/"
+   }
+  ],
+  "page": 20,
+  "limitations": [
+   "The denominator includes canceled flights and operated flights without scheduled gate-arrival times. A cancellation is a non-operation notified less than 24 hours before scheduled departure or after scheduled departure. Each airline’s actual route and airport mix is used."
+  ]
+ },
+ {
+  "id": "09",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "Does the AREX Express Train arrive first even after waiting time is included?",
+  "title": "AREX: ready at 10:01, Express arrives first; at 10:10, All-stop",
+  "support": "From Incheon Airport T1 on weekdays, the first train to reach Seoul Station depends on when you are ready to board, including the wait.",
+  "scope": "09 · Incheon Airport T1 → Seoul Station · Timetable effective 23 Oct 2026 · Both scenes use the same clock-time scale",
+  "footnote": "Only trains departing after the boarding-ready time are compared. Percentages use boarding-ready times at 1-minute steps and scheduled waiting and travel time; platform access, crowding and delays are outside the calculation.",
+  "sources": [
+   {
+    "label": "AREX · Timetable effective 23 Oct 2026",
+    "url": "https://www.airportrailroad.com/static/file/%EC%97%B4%EC%B0%A8%EC%8B%9C%EA%B0%81%ED%91%9C_261023.xlsx"
+   }
+  ],
+  "page": 23,
+  "limitations": [
+   "Only trains departing after the boarding-ready time are compared. Percentages use boarding-ready times at 1-minute steps and scheduled waiting and travel time; platform access, crowding and delays are outside the calculation."
+  ]
+ },
+ {
+  "id": "10",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "How many Singapore hawker centers close on the same days as their nearest alternative?",
+  "title": "At least 19 Singapore hawker centers share closure days with their nearest neighbor",
+  "support": "Hawker centers house food stalls. Kebun Baru’s two centers are 91m apart and share 9 full-closure days in the published 2026 schedule.",
+  "scope": "10 · 119 centers with food stalls, excluding year-round closures · 2026 schedule updated 19 Oct; collected 25 Oct · Straight-line distance",
+  "footnote": "Counts use confirmed full-center closures in published schedules and straight-line distances between centers. Individual stalls’ opening arrangements and actual walking distances depend on local conditions.",
+  "sources": [
+   {
+    "label": "Singapore NEA · 2026 closures and coordinates",
+    "url": "https://data.gov.sg/datasets/d_bda4baa634dd1cc7a6c7cad5f19e2d68/view"
+   }
+  ],
+  "page": 25,
+  "limitations": [
+   "Counts use confirmed full-center closures in published schedules and straight-line distances between centers. Individual stalls’ opening arrangements and actual walking distances depend on local conditions."
+  ]
+ },
+ {
+  "id": "11",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "Do visitors from places with high Gangwon visit rates also have high Jeju visit rates?",
+  "title": "Four Southeast Asian visitor groups: Gangwon visit rates at least 3× overall; Jeju below overall",
+  "support": "Among respondents living in Malaysia, Indonesia, the Philippines and Vietnam, Gangwon visit rates were 3.2–5.9× the overall rate; Jeju rates were 0.1–0.4×.",
+  "scope": "11 · 2025 International Visitor Survey · 19 countries/territories of residence × 6 most-visited provinces/cities · Group visit rate ÷ overall rate",
+  "footnote": "Weighted, multiple-response visit rates for visitors aged 15+ staying up to 90 days (total n=16,110). Overall rates include the Middle East and other places of residence. Charts show estimated rates without margins of error.",
+  "sources": [
+   {
+    "label": "MCST · Korea Culture & Tourism Institute",
+    "url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?bcIdx=310767&cbIdx=1127"
+   },
+   {
+    "label": "2025 International Visitor Survey · Table 3-71, p. 205 · Revised 28 Jul 2026",
+    "url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?bcIdx=310767&cbIdx=1127"
+   }
+  ],
+  "page": 27,
+  "limitations": [
+   "Weighted, multiple-response visit rates for visitors aged 15+ staying up to 90 days (total n=16,110). Overall rates include the Middle East and other places of residence. Charts show estimated rates without margins of error."
+  ]
+ },
+ {
+  "id": "12",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "Tokyo, Osaka and Kyoto combined: the same share of foreign and Japanese guest-nights?",
+  "title": "Tokyo, Osaka and Kyoto: 57% of foreign guest-nights, 20% of Japanese",
+  "support": "The three prefectures’ guest-nights are measured against each group’s national total. Both lines follow the same prefecture order, ranked by foreign guest-nights.",
+  "scope": "12 · 2025 · All 47 Japanese prefectures · Small lodging facilities included · Share of guest-nights (%)",
+  "footnote": "Guest-nights sum the number of guests staying each night. “Foreign” and “Japanese” follow Japan Tourism Agency categories: residence is the default basis, with nationality permitted where facilities cannot report residence.",
+  "sources": [
+   {
+    "label": "Japan Tourism Agency · Final 2025 accommodation data",
+    "url": "https://www.mlit.go.jp/kankocho/content/002026762.xlsx"
+   }
+  ],
+  "page": 29,
+  "limitations": [
+   "Guest-nights sum the number of guests staying each night. “Foreign” and “Japanese” follow Japan Tourism Agency categories: residence is the default basis, with nationality permitted where facilities cannot report residence."
+  ]
+ },
+ {
+  "id": "13",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "During the Daejeon Bread Festival weekend, what share of the rise in bakery transactions came from non-locals?",
+  "title": "Daejeon Bread Festival: non-locals made 67–71% of extra bakery transactions",
+  "support": "Non-locals made 50.6% of festival-weekend transactions. Their share of the increase exceeded 50.6% against either adjacent weekend.",
+  "scope": "13 · Shinhan Card published totals · Daejeon bakeries · Weekends before, during and after the 2024 festival · Transaction counts",
+  "footnote": "Local and non-local follow Shinhan Card’s published categories; detailed classification criteria are undisclosed. Comparisons use one weekend before and after the festival; other factors were not controlled for.",
+  "sources": [
+   {
+    "label": "Shinhan Card DataBada · Daejeon Bread Festival",
+    "url": "https://databada.shinhancard.com/cmnt/uses/detl/94"
+   },
+   {
+    "label": "Analysis published: Dec 2024",
+    "url": "https://databada.shinhancard.com/cmnt/uses/detl/94"
+   }
+  ],
+  "page": 31,
+  "limitations": [
+   "Local and non-local follow Shinhan Card’s published categories; detailed classification criteria are undisclosed. Comparisons use one weekend before and after the festival; other factors were not controlled for."
+  ]
+ },
+ {
+  "id": "14",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "Across Suwon’s borders, which way do work commuters and medical spending flow?",
+  "title": "Suwon: more workers commute out than in; medical spending flows the other way",
+  "support": "Suwon’s estimated net commuting outflow is Gyeonggi’s largest; its net medical spending inflow ranks second.",
+  "scope": "14 · 31 cities/counties in Gyeonggi · Employment: H2 2024; medical spending: full-year 2024 · Net flows in people and won",
+  "footnote": "Net commuting is inferred from survey estimates of workplace and resident employment, in thousands. Medical spending includes National Health Insurance, Medical Aid and pharmacies, excluding non-covered charges. Ranks use the size of each net balance. Medical spending is classified by patient residence and provider location. Dot sizes serve emphasis only.",
+  "sources": [
+   {
+    "label": "Statistics Korea · H2 2024 Local Area Labour Force Survey",
+    "url": "https://mods.go.kr/boardDownload.es?bid=211&list_no=435137&seq=1"
+   },
+   {
+    "label": "NHIS · 2024 Regional Medical Utilization Statistics",
+    "url": "https://www.nhis.or.kr/nhis/together/wbhaec06900m01.do?mode=view&articleNo=11006399"
+   }
+  ],
+  "page": 33,
+  "limitations": [
+   "Net commuting is inferred from survey estimates of workplace and resident employment, in thousands. Medical spending includes National Health Insurance, Medical Aid and pharmacies, excluding non-covered charges. Ranks use the size of each net balance. Medical spending is classified by patient residence and provider location. Dot sizes serve emphasis only."
+  ]
+ },
+ {
+  "id": "15",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "Are Korea’s housing assets worth more than Canada’s?",
+  "title": "Korea’s housing assets are 80% of Canada’s; residential land is 106%",
+  "support": "Land underlying dwellings accounts for 65.6% of housing assets in Korea and 49.7% in Canada.",
+  "scope": "15 · End-2025 · Korea provisional · Residential buildings + underlying land · CAD 1 = KRW 1,054.79",
+  "footnote": "A two-country comparison of residential buildings and underlying land at the same year-end. Cross-rate: Banque de France, 31 Dec 2025. Values are nationwide housing-asset estimates in the national accounts.",
+  "sources": [
+   {
+    "label": "Bank of Korea",
+    "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11063055"
+   },
+   {
+    "label": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610058001&pickMembers%5B0%5D=2.2&pickMembers%5B1%5D=3.1"
+   },
+   {
+    "label": "Year-end FX rate",
+    "url": "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2025-12-31"
+   }
+  ],
+  "page": 35,
+  "limitations": [
+   "A two-country comparison of residential buildings and underlying land at the same year-end. Cross-rate: Banque de France, 31 Dec 2025. Values are nationwide housing-asset estimates in the national accounts."
+  ]
+ },
+ {
+  "id": "16",
+  "axis": "place",
+  "axisLabel": "Cities & Places",
+  "question": "How does GGM’s share of Gwangju car production compare with its share of the increase?",
+  "title": "GGM: 10% of Gwangju’s car output, 39% of the increase",
+  "support": "Gwangju Global Motors (GGM) output rose by 5,371 vehicles. Kia’s new EV5 added 14,714, while existing-model output fell by 6,228.",
+  "scope": "16 · Kia AutoLand Gwangju and GGM · Vehicles produced, 2024→2025",
+  "footnote": "Actual output from Kia AutoLand Gwangju and GGM is combined. The change between the two years is split by plant and model.",
+  "sources": [
+   {
+    "label": "GGM",
+    "url": "http://www.ggmotors.com/index.do?contentId=cf2025ecaf9d2d839a613a7be5486e01dfd8db64b0c8bd551dec7bd46b17438c&wr_id=139&command=view"
+   },
+   {
+    "label": "Newsis: Kia",
+    "url": "https://www.newsis.com/view/NISX20260106_0003466822"
+   },
+   {
+    "label": "ETNews (2025)",
+    "url": "https://www.etnews.com/20250114000160"
+   },
+   {
+    "label": "Newsis: Gwangju",
+    "url": "https://www.newsis.com/view/NISX20260109_0003471798"
+   }
+  ],
+  "page": 37,
+  "limitations": [
+   "Actual output from Kia AutoLand Gwangju and GGM is combined. The change between the two years is split by plant and model."
+  ]
+ },
+ {
+  "id": "17",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Week 6: are the Top 10 country/territory counts similar for “The Trauma Code” and “When Life Gives You Tangerines”?",
+  "title": "Week 6 Top 10: “The Trauma Code” in 9 countries and territories; “When Life Gives You Tangerines” in 37",
+  "support": "The Top 10 reach of “The Trauma Code” fell after week 2. “When Life Gives You Tangerines” appeared in the Top 10 in 37–42 countries and territories each week in weeks 3–6.",
+  "scope": "17 · All 5 series in the Q1 2025 slate · First 6 weeks from release · Netflix TV Top 10, 93 countries and territories",
+  "footnote": "Includes all 5 Q1 series in Netflix’s official 2025 Korean slate. Weekly Top 10 country/territory counts are aligned to first release. Week 1 covers 2–3 days; 0 means no Top 10 entry.",
+  "sources": [
+   {
+    "label": "Weekly country/territory Top 10",
+    "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+   },
+   {
+    "label": "Next on Netflix Korea 2025",
+    "url": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+   }
+  ],
+  "page": 40,
+  "limitations": [
+   "Includes all 5 Q1 series in Netflix’s official 2025 Korean slate. Weekly Top 10 country/territory counts are aligned to first release. Week 1 covers 2–3 days; 0 means no Top 10 entry."
+  ]
+ },
+ {
+  "id": "18",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Do KBO teams with similar average attendance also have similar game-by-game attendance?",
+  "title": "KIA and SSG: about 173 fans apart on average, 3,289 at the median",
+  "support": "Median attendance was 20,500 for KIA and 17,211 for SSG. KIA drew 20,500 fans at 38 of its 73 home games.",
+  "scope": "18 · 2026 KBO regular season · KIA: 73 games; SSG: 71 games · Home-game attendance",
+  "footnote": "Actual game-level attendance is compared for two teams with similar averages. No adjustments are made for stadium capacity, opponent or day of the week.",
+  "sources": [
+   {
+    "label": "KBO · 2026 game-level attendance",
+    "url": "https://www.koreabaseball.com/Record/Crowd/GraphDaily.aspx"
+   }
+  ],
+  "page": 42,
+  "limitations": [
+   "Actual game-level attendance is compared for two teams with similar averages. No adjustments are made for stadium capacity, opponent or day of the week."
+  ]
+ },
+ {
+  "id": "19",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Does growth in foreign-film admissions in Korea persist after excluding the top-grossing films?",
+  "title": "Foreign-film admissions in Korea rose 21% overall and about 5% excluding the ten top-grossing films",
+  "support": "Korean-film admissions fell 39.0% overall and 22.2% after excluding the 10 top-grossing films. Foreign and Korean films moved in opposite directions in both comparisons.",
+  "scope": "19 · 2024→2025 · Top-grossing films excluded separately within Korean and foreign films · Admissions",
+  "footnote": "Top films are selected by box-office revenue separately for each year. Admissions are then compared after excluding each year’s selected films.",
+  "sources": [
+   {
+    "label": "KOFIC · 2025 review",
+    "url": "https://kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=71603"
+   },
+   {
+    "label": "2024 review",
+    "url": "https://www.kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=67982"
+   }
+  ],
+  "page": 44,
+  "limitations": [
+   "Top films are selected by box-office revenue separately for each year. Admissions are then compared after excluding each year’s selected films."
+  ]
+ },
+ {
+  "id": "20",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Among the top 20 songs in the year’s first week, how many stayed in the top 20 for all 26 weeks?",
+  "title": "5 of the year’s first-week top 20 songs stayed in the top 20 for all 26 weeks",
+  "support": "We tracked the year’s first-week top 20 songs as a fixed list for 26 weeks. Of these, 17 stayed in the top 200 throughout.",
+  "scope": "20 · Circle Digital Chart · Usage in Korea · Weeks 1–26, 2026 (28 Dec 2025–27 Jun 2026) · Source rechecked 28 Oct 2026 KST",
+  "footnote": "The chart weights downloads, streams, BGM and V Coloring usage and includes overseas songs. “Outside top 200” means absent from that week’s published chart. English song titles include editorial translations.",
+  "sources": [
+   {
+    "label": "Circle Chart · Korean Digital Chart, weeks 1–26",
+    "url": "https://circlechart.net/page_chart/onoff.circle?serviceGbn=ALL&termGbn=week&hitYear=2026&targetTime=01&yearTime=3"
+   }
+  ],
+  "page": 46,
+  "limitations": [
+   "The chart weights downloads, streams, BGM and V Coloring usage and includes overseas songs. “Outside top 200” means absent from that week’s published chart. English song titles include editorial translations."
+  ]
+ },
+ {
+  "id": "21",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Performing arts in Korea: how much of the rise in revenue per ticket booked came from changes in genre shares?",
+  "title": "Performing arts in Korea: genre mix explains 45% of the rise in revenue per ticket",
+  "support": "Popular music, with higher revenue per booked ticket, grew from 28.5% to 30.8% of bookings. The genre-mix effect includes changes in all genres’ shares.",
+  "scope": "21 · Performance dates in 2024 and 2025 · 9 genres in 7 groups · Extracted 2 Feb 2026",
+  "footnote": "Includes free tickets and performances in Korea by visiting overseas artists. Changes use two-year average weights. Within-group revenue per ticket changes also reflect shifts in productions, seats and discounts.",
+  "sources": [
+   {
+    "label": "KOPIS · 2025 performance ticket-sales report",
+    "url": "https://www.gokams.or.kr/DATA/GO/2025%eb%85%84%20%ea%b3%b5%ec%97%b0%ec%8b%9c%ec%9e%a5%20%ed%8b%b0%ec%bc%93%ed%8c%90%eb%a7%a4%20%ed%98%84%ed%99%a9%20%eb%b6%84%ec%84%9d%20%eb%b3%b4%ea%b3%a0%ec%84%9c(0).pdf"
+   }
+  ],
+  "page": 48,
+  "limitations": [
+   "Includes free tickets and performances in Korea by visiting overseas artists. Changes use two-year average weights. Within-group revenue per ticket changes also reflect shifts in productions, seats and discounts."
+  ]
+ },
+ {
+  "id": "22",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Does the same Buldak flavor name always carry the same manufacturer-labeled spiciness level?",
+  "title": "Buldak Habanero Lime: heat level 1 for chips, 4 for ramen",
+  "support": "In Buldak’s official US catalog, 5 of the 11 flavor names used for multiple products had different heat ratings across products.",
+  "scope": "22 · 24 Oct 2026 · All 46 entries in Buldak’s official US catalog · Manufacturer’s heat scale: 1–5",
+  "footnote": "Different package formats count as separate entries. Levels 1–5 are the manufacturer’s ordered heat ratings.",
+  "sources": [
+   {
+    "label": "Samyang Foods · Official Buldak US catalog",
+    "url": "https://buldak.com/us/product/"
+   }
+  ],
+  "page": 50,
+  "limitations": [
+   "Different package formats count as separate entries. Levels 1–5 are the manufacturer’s ordered heat ratings."
+  ]
+ },
+ {
+  "id": "23",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Six selected Korean-developed games: higher positive-review rates in Korean than in all other languages combined?",
+  "title": "Steam: Korean-language reviews have a higher positive rate than the rest combined in 5 of 6 games",
+  "support": "“Library of Ruina” is the exception: its Korean-language positive rate trails the rest combined by 4.7 pp. Japanese-language reviews have a lower positive rate than the rest combined in all 6 games.",
+  "scope": "23 · Fixed set of 6 Korean-developed games · Steam purchase reviews · Written through 23 Oct 2026 UTC",
+  "footnote": "6 selected Korean-developed games. Each language’s positive-review rate is compared with the combined rate for all other-language reviews. Language means the language each review was written in. Based on 42 API responses collected on 28 Oct 2026 KST.",
+  "sources": [
+   {
+    "label": "Steam API documentation",
+    "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService"
+   },
+   {
+    "label": "Aggregate query example",
+    "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1147560%2C%22languages%22%3A%5B%22all%22%5D%2C%22filter%22%3A1%2C%22review_type%22%3A0%2C%22purchase_type%22%3A0%2C%22num_per_page%22%3A1%2C%22filter_offtopic_activity%22%3Atrue%2C%22date_range_start%22%3A1%2C%22date_range_end%22%3A1792799999%7D"
+   }
+  ],
+  "page": 52,
+  "limitations": [
+   "6 selected Korean-developed games. Each language’s positive-review rate is compared with the combined rate for all other-language reviews. Language means the language each review was written in. Based on 42 API responses collected on 28 Oct 2026 KST."
+  ]
+ },
+ {
+  "id": "24",
+  "axis": "culture",
+  "axisLabel": "K-Culture",
+  "question": "Do age differences in impressions of foreign scripts also appear in signage preferences?",
+  "title": "Age groups view foreign scripts differently, but prefer Hangul–English public signs",
+  "support": "“Stylish” and “difficult” responses vary by age. Yet about 64–67% in every age group prefer Hangul and English together on public signs.",
+  "scope": "24 · Sep–Oct 2025 · 5,000 people aged 20–69 in Korea · Age-group n=785–1,199 · Weighted responses (%)",
+  "footnote": "Impressions and signage preferences were asked in separate questions. Each compares age-group response shares from the same survey period.",
+  "sources": [
+   {
+    "label": "NIKL · 2025 Survey of Language Awareness",
+    "url": "https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=45&pageIndex=1&report_seq=1209&searchOrder="
+   }
+  ],
+  "page": 54,
+  "limitations": [
+   "Impressions and signage preferences were asked in separate questions. Each compares age-group response shares from the same survey period."
+  ]
+ }
+]

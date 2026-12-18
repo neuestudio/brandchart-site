@@ -1,0 +1,42 @@
+/* 질문별 상세 (report-01 ~ 24) — B안 내부 페이지 규칙을 그대로 따릅니다 · 2026-12 뉴브스 */
+.question-intro{padding-bottom:64px}
+.question-intro .page-back{margin-bottom:42px}
+.question-intro .eyebrow{margin-bottom:25px;color:var(--blue)}
+.question-title{font-size:clamp(36px,4.2vw,64px);font-weight:600;line-height:1.3;letter-spacing:-.055em;word-break:keep-all;max-width:1200px}
+.question-answer{display:grid;grid-template-columns:1fr 1.5fr;gap:6vw;border-top:1px solid var(--line);margin:0 var(--pad);padding-left:0;padding-right:0}
+.question-answer-copy{max-width:760px}
+.question-answer h2{font-size:clamp(26px,2.6vw,40px);font-weight:550;line-height:1.4;letter-spacing:-.045em;word-break:keep-all}
+.question-answer-copy p{font-size:18px;line-height:1.9;color:#555;word-break:keep-all;margin-top:22px}
+.question-chart{background:#f2f2f2}
+.question-chart figure{max-width:1080px;margin:0 auto}
+.question-chart img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 7px 24px #00000007}
+.question-chart figcaption{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:22px}
+.question-chart figcaption>span{font-size:13px;line-height:1.6;color:#777;word-break:keep-all}
+.question-chart figcaption .line-link{font-size:14px;white-space:nowrap}
+.question-notes{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.question-notes h2{font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.5;margin-bottom:18px}
+.question-notes p{font-size:16px;line-height:1.85;color:#555;word-break:keep-all}
+.question-notes p+p{margin-top:12px}
+.question-sources{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.question-sources li{border-bottom:1px solid var(--line)}
+.question-sources a{display:block;padding:14px 0;font-size:16px;line-height:1.6;word-break:keep-all}
+.question-sources a:hover{color:var(--blue)}
+.question-notes .question-credit{font-size:13px;color:#777;margin-top:18px}
+.question-pager{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin:0 var(--pad);border-top:1px solid var(--line);padding-bottom:100px}
+.question-pager a{display:flex;flex-direction:column;gap:10px;padding-top:32px}
+.question-next{text-align:right;align-items:flex-end}
+.question-pager-label{font-size:13px;color:#777}
+.question-pager-title{font-size:18px;font-weight:500;line-height:1.65;letter-spacing:-.025em;word-break:keep-all;max-width:520px}
+.question-pager a:hover .question-pager-title{color:var(--blue)}
+@media(max-width:760px){
+ .question-intro{padding-bottom:42px}.question-intro .page-back{margin-bottom:30px}.question-intro .eyebrow{font-size:13px;margin-bottom:20px}
+ .question-title{font-size:30px;line-height:1.38}
+ .question-answer{grid-template-columns:1fr;gap:20px;margin:0 24px}
+ .question-answer h2{font-size:24px}.question-answer-copy p{font-size:16px;margin-top:16px}
+ .question-chart figcaption{flex-direction:column;align-items:flex-start;gap:14px}
+ .question-notes{grid-template-columns:1fr;gap:40px}
+ .question-notes h2{font-size:18px}.question-sources a{font-size:15px}
+ .question-pager{grid-template-columns:1fr;gap:0;margin:0 24px;padding-bottom:65px}
+ .question-pager a{padding:24px 0}.question-pager a+a{border-top:1px solid var(--line)}
+ .question-next{text-align:left;align-items:flex-start}.question-pager-title{font-size:16px}
+}
