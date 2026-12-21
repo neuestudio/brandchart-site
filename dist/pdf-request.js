@@ -8,6 +8,7 @@
     'insight-01': '아이코닉브랜드 인사이트<br>화면이 좋아지면 누구의 이름이 빛나는가',
     school: lang === 'en' ? 'UnboundSchool<br>Brand Course Guide (Korean)' : '언바운드스쿨<br>브랜드 수업 안내서',
     'brandchart-01-en': 'BrandChart No.01<br>What comes into view when we change the question?',
+    'school-en': 'UnboundSchool<br>Brand Lectures',
     'insight-01-en': 'Iconicbrand Insights<br>As Displays Improve, Whose Name Shines?',
   };
   const S = {

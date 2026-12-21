@@ -19,6 +19,12 @@ export const DOCS = {
     file: 'unboundschool-current-ko.pdf',
     back: '/school',
   },
+  'school-en': {
+    title: '언바운드스쿨 영문판 · Brand Lectures',
+    titleEn: 'UnboundSchool · Brand Lectures',
+    file: 'unboundschool-current-en.pdf',
+    back: '/en/school',
+  },
   'brandchart-01-en': {
     title: '브랜드차트 창간호 영문판 · What comes into view when we change the question?',
     titleEn: 'BrandChart No.01 · What comes into view when we change the question?',
