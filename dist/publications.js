@@ -1,6 +1,7 @@
 (() => {
   'use strict';
   const en = document.documentElement.lang === 'en';
+  const zh = document.documentElement.lang.startsWith('zh');
   const filters = [...document.querySelectorAll('[data-publication-filter]')];
   const items = [...document.querySelectorAll('[data-publication-kind]')];
   if (filters.length) {
@@ -13,7 +14,7 @@
         item.hidden = kind !== 'all' && item.dataset.publicationKind !== kind;
         if (!item.hidden) shown++;
       });
-      resultCount.textContent = en ? `${shown} report${shown === 1 ? '' : 's'}` : `${shown}개의 리포트`;
+      resultCount.textContent = zh ? `${shown}份报告` : en ? `${shown} report${shown === 1 ? '' : 's'}` : `${shown}개의 리포트`;
       if (updateUrl) {
         const url = new URL(window.location.href);
         if (kind === 'all') url.searchParams.delete('type');
@@ -34,7 +35,7 @@
       const expanded = expand.getAttribute('aria-expanded') !== 'true';
       expand.setAttribute('aria-expanded', String(expanded));
       contents.classList.toggle('is-collapsed', !expanded);
-      expand.textContent = en ? (expanded ? 'Show fewer questions' : 'See all 24 questions') : (expanded ? '질문 목록 접기' : '24개 질문 모두 보기');
+      expand.textContent = zh ? (expanded ? '收起问题列表' : '查看全部24个问题') : en ? (expanded ? 'Show fewer questions' : 'See all 24 questions') : (expanded ? '질문 목록 접기' : '24개 질문 모두 보기');
     });
   }
 })();

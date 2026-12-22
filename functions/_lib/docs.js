@@ -1,5 +1,5 @@
 // 메일로 보내는 PDF 목록. 키는 페이지 버튼의 data-pdf 값과 같다. 파일은 dist/files/ 에 둔다.
-// title = 한국어 메일 제목, titleEn = 영문 페이지에서 신청했을 때의 메일 제목
+// title = 한국어 메일 제목, titleEn·titleZh = 영문·중문 페이지에서 신청했을 때의 메일 제목
 export const DOCS = {
   'brandchart-01': {
     title: '브랜드차트 창간호 · 질문을 바꾸면 무엇이 보일까?',
@@ -36,6 +36,24 @@ export const DOCS = {
     titleEn: 'Iconicbrand Insights · As Displays Improve, Whose Name Shines?',
     file: 'iconicbrand-insights-01-en.pdf',
     back: '/en/insight',
+  },
+  'brandchart-01-zh': {
+    title: '브랜드차트 창간호 중문판 · 换个问题，会看见什么？',
+    titleZh: 'BrandChart No.01 · 换个问题，会看见什么？',
+    file: 'brandchart-01-zh.pdf',
+    back: '/zh/report',
+  },
+  'insight-01-zh': {
+    title: '아이코닉브랜드 인사이트 중문판 · 屏幕越来越好，谁的名字因此闪耀？',
+    titleZh: 'Iconicbrand Insights · 屏幕越来越好，谁的名字因此闪耀？',
+    file: 'iconicbrand-insights-01-zh.pdf',
+    back: '/zh/insight',
+  },
+  'school-zh': {
+    title: '언바운드스쿨 중문판 · 课程总览',
+    titleZh: 'UnboundSchool · 课程总览',
+    file: 'unboundschool-current-zh.pdf',
+    back: '/zh/school',
   },
 };
 export const LINK_DAYS = 7;

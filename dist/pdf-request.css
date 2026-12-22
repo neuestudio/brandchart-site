@@ -46,10 +46,19 @@ body.pdf-open{overflow:hidden}
 .privacy-date{margin-top:40px!important;font-size:14px;color:#777!important}
 @media(max-width:760px){.privacy-table{font-size:14px}.privacy-table td:first-child{white-space:normal}}
 /* 언어 전환 (KO ↔ EN) · 영문 처리방침 안내 — 2026-12 뉴브스 */
-.lang-switch{font-size:13px;font-weight:550;letter-spacing:.04em;color:#777;margin-left:-6px}
-.lang-switch:hover{color:var(--blue)}
-@media(max-width:760px){.lang-switch{margin-left:auto;padding:10px 4px}}
+.lang-switch{display:flex;gap:14px;font-size:13px;font-weight:550;letter-spacing:.04em;color:#777;margin-left:-6px}
+.lang-switch a:hover{color:var(--blue)}
+@media(max-width:760px){.lang-switch{margin-left:auto;gap:12px}.lang-switch a{padding:10px 2px}}
 .privacy-note{font-size:15px;color:#777!important;margin-bottom:40px}
 .privacy-note a{text-decoration:underline;text-underline-offset:4px}
 /* 영문 페이지 보정: 영문 워드마크는 1.2배라 모바일 푸터 이름 칸을 넓히고, 표지 제목은 영문이 길어 조금 줄인다 */
 @media(max-width:760px){html[lang=en] .footer-brands strong{width:170px}html[lang=en] .sheet-title{font-size:5.5vw}html[lang=en] .pub-paper>h2{font-size:5.4vw}}
+
+/* 중문 /zh/ — 본문 글꼴(Wanted Sans)에 한자가 없어 시스템 간체 글꼴로 넘긴다. Wanted Sans는 라틴 범위만 쓰고(BC Latin), 전각 부호 ，？“” 는 중문 글꼴이 그린다.
+   keep-all은 한자 사이 줄바꿈을 막아 넘치므로 끄고, 한글용 좁은 자간도 푼다. 히어로의 영문 Turn to Why.만 원래 자간. */
+@font-face{font-family:'BC Latin';src:url('assets/WantedSansVariable.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-024F,U+2000-2017,U+2020-206F,U+20AC,U+2122,U+2190-21FF}
+html[lang^=zh] body{font-family:'BC Latin',"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif}
+html[lang^=zh] *{word-break:normal!important;line-break:strict;letter-spacing:0!important}
+html[lang^=zh] .hero h1,html[lang^=zh] .why-line{letter-spacing:-.075em!important}
+html[lang^=zh] .lang-switch,html[lang^=zh] .section-kicker span:last-child{letter-spacing:.03em!important}
+html[lang^=zh] .hand-note{font-family:"Kaiti SC","STKaiti","KaiTi",serif}

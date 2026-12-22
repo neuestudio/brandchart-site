@@ -5,7 +5,7 @@
 //   APPS_SCRIPT_URL  (비밀) Apps Script 웹 앱 주소 (https://script.google.com/macros/s/…/exec)
 //   APPS_SCRIPT_KEY  (비밀) Apps Script 스크립트 속성 SHARED_KEY 와 같은 값
 // Apps Script 원본: apps-script/Code.gs
-// 메일 문구는 신청한 페이지의 언어(data.lang: 'ko' | 'en')를 따른다.
+// 메일 문구는 신청한 페이지의 언어(data.lang: 'ko' | 'en' | 'zh')를 따른다.
 import { sign } from '../_lib/sign.js';
 import { DOCS, LINK_DAYS } from '../_lib/docs.js';
 
@@ -36,10 +36,18 @@ export async function onRequestPost({ request, env }) {
   const exp = Math.floor(Date.now() / 1000) + LINK_DAYS * 86400;
   const link = `${origin}/files/${doc.file}?exp=${exp}&sig=${await sign(env.DOWNLOAD_SECRET, doc.file, exp)}`;
 
-  const en = data.lang === 'en';
-  const title = en ? doc.titleEn : doc.title;
-  const until = new Date(exp * 1000).toLocaleDateString(en ? 'en-GB' : 'ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: 'long', day: 'numeric' });
-  const L = en ? {
+  const lang = ['en', 'zh'].includes(data.lang) ? data.lang : 'ko';
+  const en = lang === 'en';
+  const title = lang === 'zh' ? (doc.titleZh || doc.titleEn || doc.title) : en ? (doc.titleEn || doc.title) : doc.title;
+  const until = new Date(exp * 1000).toLocaleDateString({ ko: 'ko-KR', en: 'en-GB', zh: 'zh-CN' }[lang], { timeZone: 'Asia/Seoul', year: 'numeric', month: 'long', day: 'numeric' });
+  const L = lang === 'zh' ? {
+    subject: `[BrandChart] ${title}`,
+    hello: `${esc(name)}，您好！这是您申请的PDF。`,
+    button: '下载PDF',
+    until: `链接在${until}之前有效。引用时请注明BrandChart及原始资料来源。`,
+    foot: `Turn to Why. · BrandChart<br>${origin}<br>由于有人使用 ${esc(email)} 申请了PDF，我们向您发送了这封邮件。如果不是您本人申请，请忽略本邮件。`,
+    text: `${title}\n\n${name}，您好！这是您申请的PDF。\n\n下载PDF：${link}\n\n链接在${until}之前有效。\n\nBrandChart · ${origin}`,
+  } : en ? {
     subject: `[BRANDCHART] ${title}`,
     hello: `Hello ${esc(name)}, here is the PDF you requested.`,
     button: 'Download the PDF',
@@ -69,7 +77,7 @@ export async function onRequestPost({ request, env }) {
       headers: { 'content-type': 'text/plain;charset=utf-8' },
       body: JSON.stringify({
         key: env.APPS_SCRIPT_KEY,
-        doc: data.doc, docTitle: doc.title, lang: en ? 'en' : 'ko',
+        doc: data.doc, docTitle: doc.title, lang,
         name, email, company, position, news,
         page: clean(data.page, 200),
         subject: L.subject, html, text: L.text,

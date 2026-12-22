@@ -1,0 +1,578 @@
+[
+ {
+  "id": "01",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "谷歌数据中心的无碳电力匹配比例相近，未匹配用电量也相近吗？",
+  "title": "谷歌未匹配无碳电力的用电量，增至原来的约1.4倍",
+  "support": "与同一时间、同一地区的无碳电力相匹配的比例相近：66%→65%。总用电量则由30.6增至42.4 TWh。",
+  "scope": "01 · 谷歌全球数据中心 · 2024→2025年 · 按时间与地区匹配无碳电力（CFE）· 用电量（TWh）",
+  "footnote": "假设CFE比例的四舍五入误差为±0.5个百分点，未匹配用电量的增幅约为38–47%。未匹配用电量、实际来自化石燃料的用电量与排放量是不同指标。约75%是将未匹配量维持在上年水平的计算结果。",
+  "sources": [
+   {
+    "label": "谷歌2026年环境报告第93至94页",
+    "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"
+   },
+   {
+    "label": "小时级无碳电力核算方法",
+    "url": "https://www.gstatic.com/gumdrop/sustainability/24x7-carbon-free-energy-methodologies-metrics.pdf"
+   }
+  ],
+  "page": 6,
+  "limitations": [
+   "假设CFE比例的四舍五入误差为±0.5个百分点，未匹配用电量的增幅约为38–47%。未匹配用电量、实际来自化石燃料的用电量与排放量是不同指标。约75%是将未匹配量维持在上年水平的计算结果。"
+  ]
+ },
+ {
+  "id": "02",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "统一COSRX的并表期间后，爱茉莉太平洋的收入增长率会改变多少？",
+  "title": "爱茉莉太平洋收入增长9.5%；统一COSRX并表期间后为4.2%",
+  "support": "COSRX收入在2024年计入8个月，在2025年计入12个月。加入收购前4个月的备考收入，统一比较期间。",
+  "scope": "02 · 爱茉莉太平洋合并收入 · 2024→2025年 · 公布口径与统一COSRX并表期间后的口径",
+  "footnote": "COSRX是爱茉莉太平洋收购的护肤品牌。使用企业合并附注披露的收购前备考收入，仅统一并表期间。未另行调整汇率及价格变动。",
+  "sources": [
+   {
+    "label": "爱茉莉太平洋2025年业务报告",
+    "url": "https://kind.krx.co.kr/external/2026/03/18/001026/20260318004903/11011.htm"
+   },
+   {
+    "label": "合并报表附注37 · 上年COSRX企业合并",
+    "url": "https://kind.krx.co.kr/external/2026/03/18/001026/20260318004903/11011.htm"
+   }
+  ],
+  "page": 8,
+  "limitations": [
+   "COSRX是爱茉莉太平洋收购的护肤品牌。使用企业合并附注披露的收购前备考收入，仅统一并表期间。未另行调整汇率及价格变动。"
+  ]
+ },
+ {
+  "id": "03",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "GE出售所持的全部GE医疗股份后，GE名称也会消失吗？",
+  "title": "GE售清所持股份，GE医疗仍使用GE商标",
+  "support": "GE截至2024年底已出售全部剩余股份。GE医疗（GE HealthCare）的商标许可初始期限为10年，符合条件时每次续期10年。",
+  "scope": "03 · GE医疗2025年报 · 对照GE商标许可协议与海尔收购公告",
+  "footnote": "比较GE名称与标志的合同权利。40年包含两次各10年的延长，续期与终止依各协议条件执行。",
+  "sources": [
+   {
+    "label": "GE医疗2025年报",
+    "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm"
+   },
+   {
+    "label": "商标合同§7.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1932393/000119312523001161/d386556dex104.htm"
+   },
+   {
+    "label": "GE Vernova 2025委托投票书第35页",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681025000049/gev-20250328.htm"
+   },
+   {
+    "label": "海尔收购公告",
+    "url": "https://www.haier.com/global/press-events/news/20160115_142609.shtml"
+   }
+  ],
+  "page": 10,
+  "limitations": [
+   "比较GE名称与标志的合同权利。40年包含两次各10年的延长，续期与终止依各协议条件执行。"
+  ]
+ },
+ {
+  "id": "04",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "中国的生产占比下降，耐克鞋类生产会更均匀地分散到各国吗？",
+  "title": "耐克鞋类：中国占比下降，生产却更集中于前两大生产国",
+  "support": "耐克鞋类的中国生产占比从35%降至16%，但各年度前两大生产国的合计占比从64%升至79%。",
+  "scope": "04 · NIKE Brand鞋类产量 · 2006、2011、2016、2021、2026财年 · 各国占比（%）· 财年于5月底结束",
+  "footnote": "数据为公布的各国产量占比近似值。前两大生产国按各年度排名确定，折线连接间隔五年的观测值。",
+  "sources": [
+   {
+    "label": "NIKE FY2006",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-06-156152/d10k.htm"
+   },
+   {
+    "label": "FY2011",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-11-194791/d10k.htm"
+   },
+   {
+    "label": "FY2016",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-16-000336/nke-5312016x10k.htm"
+   },
+   {
+    "label": "FY2021",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-21-000028/nke-20210531.htm"
+   },
+   {
+    "label": "FY2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
+   }
+  ],
+  "page": 12,
+  "limitations": [
+   "数据为公布的各国产量占比近似值。前两大生产国按各年度排名确定，折线连接间隔五年的观测值。"
+  ]
+ },
+ {
+  "id": "05",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "Interparfums这三个品牌的收入占比上升，有多少来自其他品牌收入下降？",
+  "title": "Interparfums：三品牌占比增幅的83%，来自其余品牌收入下降",
+  "support": "Jimmy Choo、Coach与Montblanc收入增长4.9%，其余品牌收入下降20.5%。",
+  "scope": "05 · 香水授权运营商Interparfums SA · 2025与2026年1–9月 · 香水收入 · 欧元口径",
+  "footnote": "占比纵轴从68%起始。按两种收入变动代入顺序分别计算后取平均，贡献率使用四舍五入前的数值计算。收入同时反映价格、汇率与销量的变化。",
+  "sources": [
+   {
+    "label": "2026年1至9月收入公告",
+    "url": "https://media.interparfums-finance.fr/en/pdf/press-releases/co211026-en.pdf"
+   },
+   {
+    "label": "2026年半年报",
+    "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/09/09/cpr03_lesechos_16165_1432559_RS_2026_VA.pdf"
+   }
+  ],
+  "page": 14,
+  "limitations": [
+   "占比纵轴从68%起始。按两种收入变动代入顺序分别计算后取平均，贡献率使用四舍五入前的数值计算。收入同时反映价格、汇率与销量的变化。"
+  ]
+ },
+ {
+  "id": "06",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "新纳入凯悦网络的客房，都是新建的吗？",
+  "title": "凯悦新纳入客房的63%，来自现有酒店更换合作伙伴",
+  "support": "The Venetian与The Palazzo将预订及会员合作伙伴从IHG改为凯悦，使7,092间现有客房纳入凯悦网络。",
+  "scope": "06 · 2025年第1季度 · 凯悦与IHG（洲际酒店集团）披露资料 · 客房数 · 预订及会员合作网络变更",
+  "footnote": "新纳入客房采用披露的“openings”口径，包含现有酒店加入合作网络的客房。",
+  "sources": [
+   {
+    "label": "Hyatt 2025年第1季度",
+    "url": "https://investors.hyatt.com/news/investor-news/news-details/2025/Hyatt-Reports-First-Quarter-2025-Results/default.aspx"
+   },
+   {
+    "label": "IHG 2025年第1季度",
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/results/2025/q1-trading-update/q1-trading-update-31-march-2025.pdf"
+   },
+   {
+    "label": "合作FAQ",
+    "url": "https://world.hyatt.com/content/gp/en/landing/the-venetian-resort.html"
+   }
+  ],
+  "page": 16,
+  "limitations": [
+   "新纳入客房采用披露的“openings”口径，包含现有酒店加入合作网络的客房。"
+  ]
+ },
+ {
+  "id": "07",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "超期赔付案件的等待天数，占全部等待天数的多大比例？",
+  "title": "超期赔付笔数占3.14%，累计等待天数占比至少35.85%",
+  "support": "赔付笔数按每案一笔计，等待天数则累加各案等待的工作日。等待越久的案件，在总等待天数中占比越大。",
+  "scope": "07 · 16家财险公司长期保险披露 · 前3个财年新签合同中，于2026年上半年申请理赔并完成审核的已赔付案件",
+  "footnote": "仅计已赔付案件（未结案与拒赔案件除外）。按披露的期限内赔付天数与超期天数计算下限，并向下舍入至小数点后两位。各公司下限值与服务质量排名含义不同。YEBYEOL数据对应从MG保险转入的合同。",
+  "sources": [
+   {
+    "label": "韩国财产保险协会 · 理赔支付时间",
+    "url": "https://consumer.knia.or.kr/disclosure/item/08.do"
+   },
+   {
+    "label": "案件数与披露范围",
+    "url": "https://consumer.knia.or.kr/disclosure/item/07.do"
+   }
+  ],
+  "page": 18,
+  "limitations": [
+   "仅计已赔付案件（未结案与拒赔案件除外）。按披露的期限内赔付天数与超期天数计算下限，并向下舍入至小数点后两位。各公司下限值与服务质量排名含义不同。YEBYEOL数据对应从MG保险转入的合同。"
+  ]
+ },
+ {
+  "id": "08",
+  "axis": "brand",
+  "axisLabel": "企业与品牌",
+  "question": "允许的延误时间改变，航空公司排名会变吗？",
+  "title": "KLM与瑞安航空：允许延误时间不同，到达确认率的高低顺序逆转",
+  "support": "按相同延误标准比较荷兰皇家航空（KLM）等14家公司。其中11家在15分钟与2小时标准下的排名相差至少3位。",
+  "scope": "08 · 2025年 · 英国CAA统计机场的定期到达航班 · 按航空公司名称汇总，未合并关联公司 · 航班量至少1万的14家公司",
+  "footnote": "分母包括取消航班，以及缺少计划到达登机口时间信息的实际执飞航班。取消指在计划起飞前不足24小时或计划起飞时间之后通知不执行的航班。按各公司的实际航线与机场构成统计。",
+  "sources": [
+   {
+    "label": "CAA · 2025年准点统计",
+    "url": "https://www.caa.co.uk/data-and-analysis/uk-aviation-market/flight-punctuality/uk-flight-punctuality-statistics/2025/"
+   }
+  ],
+  "page": 20,
+  "limitations": [
+   "分母包括取消航班，以及缺少计划到达登机口时间信息的实际执飞航班。取消指在计划起飞前不足24小时或计划起飞时间之后通知不执行的航班。按各公司的实际航线与机场构成统计。"
+  ]
+ },
+ {
+  "id": "09",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "算上候车时间，机场铁路直达列车仍会先到吗？",
+  "title": "机场铁路：10:01准备，直达先到；10:10准备，普通先到",
+  "support": "平日在仁川机场T1，准备乘车的时刻不同，计入候车时间后先到首尔站的列车也会不同。",
+  "scope": "09 · 仁川机场T1→首尔站 · 2026年10月23日起施行的时刻表 · 两个场景采用相同的实际时间刻度",
+  "footnote": "仅比较准备乘车时刻之后发车的列车。占比按间隔1分钟的准备时刻计算，仅计时刻表上的候车与运行时间；前往站台、拥挤及延误时间不在计算范围内。",
+  "sources": [
+   {
+    "label": "机场铁路 · 2026.10.23起执行时刻表",
+    "url": "https://www.airportrailroad.com/static/file/%EC%97%B4%EC%B0%A8%EC%8B%9C%EA%B0%81%ED%91%9C_261023.xlsx"
+   }
+  ],
+  "page": 23,
+  "limitations": [
+   "仅比较准备乘车时刻之后发车的列车。占比按间隔1分钟的准备时刻计算，仅计时刻表上的候车与运行时间；前往站台、拥挤及延误时间不在计算范围内。"
+  ]
+ },
+ {
+  "id": "10",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "新加坡有多少小贩中心，与最近的另一处中心同日休业？",
+  "title": "新加坡至少19座小贩中心，与最近的另一座有共同停业日",
+  "support": "小贩中心是餐饮摊位集聚的场所。Kebun Baru的两座中心仅相距91米，但2026年公开日程中有9天同时全场暂停营业。",
+  "scope": "10 · 设有餐饮摊位的中心，剔除全年关闭者后共119座 · 2026年日程（10月19日更新）· 10月25日采集 · 直线距离",
+  "footnote": "按公开日程中已确定的全场停业日期及中心之间的直线距离统计。个别摊位的营业安排与实际步行距离取决于现场情况。",
+  "sources": [
+   {
+    "label": "新加坡NEA · 2026年小贩中心停业日及坐标",
+    "url": "https://data.gov.sg/datasets/d_bda4baa634dd1cc7a6c7cad5f19e2d68/view"
+   }
+  ],
+  "page": 25,
+  "limitations": [
+   "按公开日程中已确定的全场停业日期及中心之间的直线距离统计。个别摊位的营业安排与实际步行距离取决于现场情况。"
+  ]
+ },
+ {
+  "id": "11",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "来自江原到访率较高的国家或地区的游客，济州到访率也高吗？",
+  "title": "东南亚四地访韩客：江原到访率为总体3倍以上，济州低于总体",
+  "support": "居住在马来西亚、印度尼西亚、菲律宾及越南的受访者，江原到访率为总体的3.2–5.9倍，济州则为总体的0.1–0.4倍。",
+  "scope": "11 · 2025年外国游客调查 · 19个居住国及地区×到访率最高的6个市、道 · 该组到访率÷总体到访率",
+  "footnote": "对15岁及以上、在韩停留不超过90天的游客计算加权到访率，可多选（总体n=16,110）。总体还包括中东及其他居住国和地区。图示为估计到访率，未列误差范围。",
+  "sources": [
+   {
+    "label": "韩国文化体育观光部 · 韩国文化观光研究院",
+    "url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?bcIdx=310767&cbIdx=1127"
+   },
+   {
+    "label": "2025年外国游客调查表3-71（第205页），2026.7.28修订版",
+    "url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?bcIdx=310767&cbIdx=1127"
+   }
+  ],
+  "page": 27,
+  "limitations": [
+   "对15岁及以上、在韩停留不超过90天的游客计算加权到访率，可多选（总体n=16,110）。总体还包括中东及其他居住国和地区。图示为估计到访率，未列误差范围。"
+  ]
+ },
+ {
+  "id": "12",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "东京、大阪、京都在外国人与日本人住宿人夜数中的占比相同吗？",
+  "title": "东京、大阪、京都的住宿人夜占比：外国人57%，日本人20%",
+  "support": "东京都、大阪府、京都府的住宿人夜数，分别与外国人、日本人各自的全国总量比较。两条线均按外国人住宿量降序，以同一地区顺序累加。",
+  "scope": "12 · 2025年 · 日本47个都道府县 · 含小型住宿设施 · 住宿人夜数占比（%）",
+  "footnote": "住宿人夜数为每日住宿人数之和。“外国人／日本人”采用日本观光厅分类，原则上按住所区分；难以据此填报的设施可按国籍区分。",
+  "sources": [
+   {
+    "label": "日本观光厅 · 2025年住宿统计最终值",
+    "url": "https://www.mlit.go.jp/kankocho/content/002026762.xlsx"
+   }
+  ],
+  "page": 29,
+  "limitations": [
+   "住宿人夜数为每日住宿人数之和。“外国人／日本人”采用日本观光厅分类，原则上按住所区分；难以据此填报的设施可按国籍区分。"
+  ]
+ },
+ {
+  "id": "13",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "大田面包节周末，糕点店交易笔数增量中，外地客贡献了多少？",
+  "title": "大田面包节周末：糕点店新增交易的67–71%来自外地客",
+  "support": "节庆周末全部交易中，外地客占50.6%。无论与前一周还是后一周的周末相比，外地客在交易增量中的占比都高于50.6%。",
+  "scope": "13 · 新韩卡公开汇总 · 大田市糕点店 · 2024年节庆前、中、后周末 · 交易笔数",
+  "footnote": "本地客与外地客按新韩卡公开分类划分（细分标准未公布）。与面包节前后各一个周末比较，未控制其他因素。",
+  "sources": [
+   {
+    "label": "新韩卡DataBada · 大田面包节",
+    "url": "https://databada.shinhancard.com/cmnt/uses/detl/94"
+   },
+   {
+    "label": "分析文章发表于2024.12",
+    "url": "https://databada.shinhancard.com/cmnt/uses/detl/94"
+   }
+  ],
+  "page": 31,
+  "limitations": [
+   "本地客与外地客按新韩卡公开分类划分（细分标准未公布）。与面包节前后各一个周末比较，未控制其他因素。"
+  ]
+ },
+ {
+  "id": "14",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "跨越水原市界，通勤与诊疗费用各向哪个方向流动？",
+  "title": "水原：出城上班的人多于进城者，诊疗费用则流入多于流出",
+  "support": "水原的估计跨市通勤净流出规模居京畿道第1，诊疗费用净流入规模居第2。",
+  "scope": "14 · 京畿道31个市郡 · 就业：2024年下半年／诊疗费用：2024全年 · 比较公布值的绝对规模",
+  "footnote": "通勤净额由工作地与居住地就业人数的抽样估计差额推算，人数以千人为单位。诊疗费包括健康保险、医疗救助及药房费用，不含非医保费用。排名按就业人数及诊疗费各自的净额规模确定。诊疗费按居住地与医疗机构所在地划分；点的大小仅用于强调。",
+  "sources": [
+   {
+    "label": "韩国统计厅 · 2024年下半年地区就业调查",
+    "url": "https://mods.go.kr/boardDownload.es?bid=211&list_no=435137&seq=1"
+   },
+   {
+    "label": "韩国国民健康保险公团 · 2024年地区医疗利用统计年鉴",
+    "url": "https://www.nhis.or.kr/nhis/together/wbhaec06900m01.do?mode=view&articleNo=11006399"
+   }
+  ],
+  "page": 33,
+  "limitations": [
+   "通勤净额由工作地与居住地就业人数的抽样估计差额推算，人数以千人为单位。诊疗费包括健康保险、医疗救助及药房费用，不含非医保费用。排名按就业人数及诊疗费各自的净额规模确定。诊疗费按居住地与医疗机构所在地划分；点的大小仅用于强调。"
+  ]
+ },
+ {
+  "id": "15",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "韩国住宅资产总额高于加拿大吗？",
+  "title": "韩国住宅资产总额为加拿大的80%，住宅附属土地为106%",
+  "support": "住宅附属土地占住宅资产总额的比重，韩国为65.6%，加拿大为49.7%。",
+  "scope": "15 · 2025年末 · 韩国为初步值 · 住宅建筑＋附属土地 · 1加元＝1,054.79韩元",
+  "footnote": "比较两国同一年末的住宅建筑及附属土地。交叉汇率：法国央行，2025年12月31日。比较单位为国民账户中估计的全国住宅资产总额。",
+  "sources": [
+   {
+    "label": "韩国银行",
+    "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201264&nttId=11063055"
+   },
+   {
+    "label": "加拿大统计局",
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610058001&pickMembers%5B0%5D=2.2&pickMembers%5B1%5D=3.1"
+   },
+   {
+    "label": "年末汇率",
+    "url": "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2025-12-31"
+   }
+  ],
+  "page": 35,
+  "limitations": [
+   "比较两国同一年末的住宅建筑及附属土地。交叉汇率：法国央行，2025年12月31日。比较单位为国民账户中估计的全国住宅资产总额。"
+  ]
+ },
+ {
+  "id": "16",
+  "axis": "place",
+  "axisLabel": "城市与场所",
+  "question": "GGM在光州汽车总产量和产量增量中的占比相差多少？",
+  "title": "GGM占光州汽车产量的10%，占产量增量的39%",
+  "support": "Gwangju Global Motors（GGM）增产5,371辆。起亚新增EV5产量14,714辆，原有车型则减产6,228辆。",
+  "scope": "16 · 起亚光州工厂、GGM · 2024→2025年汽车产量",
+  "footnote": "汇总起亚光州工厂与GGM的实际产量，并将两年产量之差按工厂及车型拆分。",
+  "sources": [
+   {
+    "label": "GGM",
+    "url": "http://www.ggmotors.com/index.do?contentId=cf2025ecaf9d2d839a613a7be5486e01dfd8db64b0c8bd551dec7bd46b17438c&wr_id=139&command=view"
+   },
+   {
+    "label": "Newsis起亚",
+    "url": "https://www.newsis.com/view/NISX20260106_0003466822"
+   },
+   {
+    "label": "电子新闻（2025）",
+    "url": "https://www.etnews.com/20250114000160"
+   },
+   {
+    "label": "Newsis光州",
+    "url": "https://www.newsis.com/view/NISX20260109_0003471798"
+   }
+  ],
+  "page": 37,
+  "limitations": [
+   "汇总起亚光州工厂与GGM的实际产量，并将两年产量之差按工厂及车型拆分。"
+  ]
+ },
+ {
+  "id": "17",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "第6周，《外伤重症中心》与《苦尽柑来遇见你》进入Top 10的国家和地区数量相近吗？",
+  "title": "第6周Top 10覆盖：《外伤重症中心》9个国家和地区，《苦尽柑来遇见你》37个",
+  "support": "《外伤重症中心》进入Top 10的国家和地区数在第2周后减少；《苦尽柑来遇见你》在第3至6周，每周均列入37至42个国家和地区的Top 10。",
+  "scope": "17 · 2025年第1季度片单全部5部剧集 · 首播起6周 · Netflix电视类Top 10，93个国家和地区",
+  "footnote": "包括Netflix官方2025年韩国片单中的全部5部第1季度剧集，按首播周对齐，比较每周进入Top 10的国家和地区数。第1周仅观测2至3天；0表示未进入Top 10。",
+  "sources": [
+   {
+    "label": "各国和地区Top 10周数据",
+    "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+   },
+   {
+    "label": "Next on Netflix Korea 2025",
+    "url": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+   }
+  ],
+  "page": 40,
+  "limitations": [
+   "包括Netflix官方2025年韩国片单中的全部5部第1季度剧集，按首播周对齐，比较每周进入Top 10的国家和地区数。第1周仅观测2至3天；0表示未进入Top 10。"
+  ]
+ },
+ {
+  "id": "18",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "平均观众人数相近的韩国职棒球队，每场观众人数也相近吗？",
+  "title": "KIA与SSG平均观众数相差约173人，中位数相差3,289人",
+  "support": "将各场观众数从少到多排列，中位数为KIA的20,500人和SSG的17,211人。KIA的73场主场比赛中，有38场观众数为20,500人。",
+  "scope": "18 · 2026年KBO常规赛 · KIA 73场、SSG 71场 · 主场观众数（人）",
+  "footnote": "比较平均观众数接近的两支球队各场实际观众数，未对球场容量、对手或星期进行调整。",
+  "sources": [
+   {
+    "label": "KBO · 2026年逐场观众记录",
+    "url": "https://www.koreabaseball.com/Record/Crowd/GraphDaily.aspx"
+   }
+  ],
+  "page": 42,
+  "limitations": [
+   "比较平均观众数接近的两支球队各场实际观众数，未对球场容量、对手或星期进行调整。"
+  ]
+ },
+ {
+  "id": "19",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "剔除票房收入最高的影片后，韩国影院的外国电影观众人次仍在增长吗？",
+  "title": "韩国影院外国电影观众人次增长21%；剔除票房前10名后约增5%",
+  "support": "韩国电影观众人次整体下降39.0%，剔除票房前10名后仍下降22.2%。无论是否剔除头部作品，外国电影观众人次增长，韩国电影则下降。",
+  "scope": "19 · 2024→2025年 · 分别剔除韩国电影、外国电影中的票房头部作品 · 观众人次",
+  "footnote": "各年分别按票房收入选出头部作品，再比较剔除各年入选作品后的其余观众人次。",
+  "sources": [
+   {
+    "label": "韩国电影振兴委员会 · 2025年总结",
+    "url": "https://kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=71603"
+   },
+   {
+    "label": "2024年总结",
+    "url": "https://www.kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=67982"
+   }
+  ],
+  "page": 44,
+  "limitations": [
+   "各年分别按票房收入选出头部作品，再比较剔除各年入选作品后的其余观众人次。"
+  ]
+ },
+ {
+  "id": "20",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "年初前20首歌曲中，有几首连续26周保持在前20名？",
+  "title": "年初前20首歌曲中，5首连续26周保持在前20名",
+  "support": "固定年初首周前20首歌曲名单，追踪26周。其中17首在这26周中每周均保持在前200名。",
+  "scope": "20 · Circle数字榜 · 韩国境内使用量 · 2026年第1至26周（2025.12.28–2026.6.27）· 2026.10.28（KST）复核原始资料",
+  "footnote": "按权重汇总下载、流媒体、BGM及V Coloring使用量，包含海外歌曲。“200名以外”表示该周公布的榜单中未出现。歌名采用英文表记，其中部分为编辑译名。",
+  "sources": [
+   {
+    "label": "Circle Chart · 韩国数字榜第1至26周",
+    "url": "https://circlechart.net/page_chart/onoff.circle?serviceGbn=ALL&termGbn=week&hitYear=2026&targetTime=01&yearTime=3"
+   }
+  ],
+  "page": 46,
+  "limitations": [
+   "按权重汇总下载、流媒体、BGM及V Coloring使用量，包含海外歌曲。“200名以外”表示该周公布的榜单中未出现。歌名采用英文表记，其中部分为编辑译名。"
+  ]
+ },
+ {
+  "id": "21",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "韩国演出每张预订票销售额的增幅中，有多少来自各类型预订占比变化？",
+  "title": "韩国演出每张预订票销售额的增幅中，45%来自各类型预订占比变化",
+  "support": "每张预订票销售额较高的流行音乐，预订占比从28.5%升至30.8%。类型构成效应也包含其他类型占比的变化。",
+  "scope": "21 · 按2024、2025年演出日期统计 · 9个类型合并为7组 · 2026.2.2提取版本",
+  "footnote": "包含免费出票及访韩演出。使用两年平均权重分解增幅。各类型组每张预订票销售额的变化，也包含作品、座位及折扣构成的变化。",
+  "sources": [
+   {
+    "label": "KOPIS · 2025年演出市场票务销售报告",
+    "url": "https://www.gokams.or.kr/DATA/GO/2025%eb%85%84%20%ea%b3%b5%ec%97%b0%ec%8b%9c%ec%9e%a5%20%ed%8b%b0%ec%bc%93%ed%8c%90%eb%a7%a4%20%ed%98%84%ed%99%a9%20%eb%b6%84%ec%84%9d%20%eb%b3%b4%ea%b3%a0%ec%84%9c(0).pdf"
+   }
+  ],
+  "page": 48,
+  "limitations": [
+   "包含免费出票及访韩演出。使用两年平均权重分解增幅。各类型组每张预订票销售额的变化，也包含作品、座位及折扣构成的变化。"
+  ]
+ },
+ {
+  "id": "22",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "Buldak同一口味名称的产品，制造商标示的辣度也相同吗？",
+  "title": "Buldak Habanero Lime：薯片标注辣度1级，拉面4级",
+  "support": "Buldak美国官方目录中，11个用于多个商品的口味名称里，有5个的辣度标注因商品而异。",
+  "scope": "22 · 2026.10.24 · Buldak美国官方目录全部46项商品 · 厂商辣度标注1至5级",
+  "footnote": "口味名称保留美国目录英文原名。不同包装形式按独立商品计数。1至5级是厂商标示辣度顺序的等级。",
+  "sources": [
+   {
+    "label": "三养食品 · Buldak美国官方目录",
+    "url": "https://buldak.com/us/product/"
+   }
+  ],
+  "page": 50,
+  "limitations": [
+   "口味名称保留美国目录英文原名。不同包装形式按独立商品计数。1至5级是厂商标示辣度顺序的等级。"
+  ]
+ },
+ {
+  "id": "23",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "所选6款韩国开发游戏中，韩语评论好评率是否高于其余语言评论的合并好评率？",
+  "title": "所选6款Steam游戏中，5款的韩语好评率高于其余语言合并水平",
+  "support": "《废墟图书馆》的韩语评论好评率比其余语言评论的合并好评率低4.7个百分点。6款游戏的日语评论好评率均低于非日语评论的合并好评率。",
+  "scope": "23 · 固定比较6款韩国开发游戏 · 在Steam购买游戏的用户评论 · 截至2026.10.23（UTC）撰写的评论",
+  "footnote": "选定6款韩国开发游戏进行案例比较。各语言评论好评率均与其余语言评论的合并好评率比较，按评论撰写语言分类。使用2026.10.28（KST）采集的42份API响应。",
+  "sources": [
+   {
+    "label": "Steam API文档",
+    "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService"
+   },
+   {
+    "label": "汇总查询示例",
+    "url": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%22%3A1147560%2C%22languages%22%3A%5B%22all%22%5D%2C%22filter%22%3A1%2C%22review_type%22%3A0%2C%22purchase_type%22%3A0%2C%22num_per_page%22%3A1%2C%22filter_offtopic_activity%22%3Atrue%2C%22date_range_start%22%3A1%2C%22date_range_end%22%3A1792799999%7D"
+   }
+  ],
+  "page": 52,
+  "limitations": [
+   "选定6款韩国开发游戏进行案例比较。各语言评论好评率均与其余语言评论的合并好评率比较，按评论撰写语言分类。使用2026.10.28（KST）采集的42份API响应。"
+  ]
+ },
+ {
+  "id": "24",
+  "axis": "culture",
+  "axisLabel": "韩国文化",
+  "question": "不同年龄对外文的印象有别，对指示标识的偏好也不同吗？",
+  "title": "各年龄层对外文观感不同，却都偏好公共标识并列使用韩文与英文",
+  "support": "“时尚”与“难懂”的回答因年龄而异，但各年龄层约64%至67%都偏好公共标识同时使用韩文和英文。",
+  "scope": "24 · 2025年9–10月 · 韩国20–69岁5,000人 · 各年龄组n=785–1,199 · 加权回答比例（%）",
+  "footnote": "观感与标识偏好由不同题目分别询问。各图比较同一调查期间不同年龄组对相应题目的回答比例。",
+  "sources": [
+   {
+    "label": "韩国国立国语院 · 2025年国民语言意识调查",
+    "url": "https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=45&pageIndex=1&report_seq=1209&searchOrder="
+   }
+  ],
+  "page": 54,
+  "limitations": [
+   "观感与标识偏好由不同题目分别询问。各图比较同一调查期间不同年龄组对相应题目的回答比例。"
+  ]
+ }
+]

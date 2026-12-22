@@ -1,12 +1,15 @@
 // PDF 메일 신청 창 — data-pdf="문서키" 가 붙은 링크·버튼을 누르면 열린다. (2026-12 뉴브스)
-// 문서키는 functions/_lib/docs.js 와 같아야 한다. 화면 문구는 <html lang> 에 따라 한국어·영어.
+// 문서키는 functions/_lib/docs.js 와 같아야 한다. 화면 문구는 <html lang> 에 따라 한국어·영어·중국어.
 (() => {
   'use strict';
-  const lang = document.documentElement.lang === 'en' ? 'en' : 'ko';
+  const lang = document.documentElement.lang.startsWith('zh') ? 'zh' : document.documentElement.lang === 'en' ? 'en' : 'ko';
   const DOCS = {
     'brandchart-01': '브랜드차트 창간호<br>질문을 바꾸면 무엇이 보일까?',
     'insight-01': '아이코닉브랜드 인사이트<br>화면이 좋아지면 누구의 이름이 빛나는가',
     school: lang === 'en' ? 'UnboundSchool<br>Brand Course Guide (Korean)' : '언바운드스쿨<br>브랜드 수업 안내서',
+    'brandchart-01-zh': 'BrandChart No.01<br>换个问题，会看见什么？',
+    'insight-01-zh': 'Iconicbrand Insights<br>屏幕越来越好，谁的名字因此闪耀？',
+    'school-zh': 'UnboundSchool<br>课程总览',
     'brandchart-01-en': 'BrandChart No.01<br>What comes into view when we change the question?',
     'school-en': 'UnboundSchool<br>Brand Lectures',
     'insight-01-en': 'Iconicbrand Insights<br>As Displays Improve, Whose Name Shines?',
@@ -31,6 +34,16 @@
       badEmail: 'Please check your email address.', missing: 'Please fill in your name, email, company and job title.', noAgree: 'Please agree to the collection and use of your personal information.',
       sending: 'Sending…', sent: (e) => `Sent to ${e}. Please check your inbox, including the spam folder.`,
       notReady: 'Email delivery will be connected before the site launches.', failed: 'We couldn’t send it. Please try again in a moment.',
+    },
+    zh: {
+      close: '关闭', eyebrow: '通过邮件获取PDF', lede: '我们会把PDF链接发送到您填写的邮箱。链接有效期为7天。',
+      name: '姓名', email: '邮箱', company: '公司', position: '职位',
+      agree: '<b>[必选]</b> 同意收集和使用个人信息。',
+      note: '收集项目：姓名、邮箱、公司、职位 · 目的：发送PDF链接及回复咨询 · 保留期限：自申请之日起1年。<br>您可以不同意，但这样将无法通过邮件收到PDF。',
+      privacy: '隐私政策', news: '[可选] 通过邮件接收新报告与课程的消息。', submit: '发送给我',
+      badEmail: '请检查邮箱地址。', missing: '请填写姓名、邮箱、公司和职位。', noAgree: '请同意收集和使用个人信息。',
+      sending: '正在发送…', sent: (e) => `已发送至${e}。请查看收件箱（包括垃圾邮件文件夹）。`,
+      notReady: '邮件发送功能将在网站正式开放前接通。', failed: '发送失败，请稍后再试。',
     },
   }[lang];
   let dlg, form, status, submit, opened = 0, lastTrigger;
