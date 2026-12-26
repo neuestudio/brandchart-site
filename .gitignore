@@ -2,3 +2,7 @@
 .wrangler/
 node_modules/
 .dev.vars
+gabia-dist/
+gabia/config.php
+.ftp
+.gabia-manifest.json

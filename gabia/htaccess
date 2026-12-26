@@ -1,0 +1,55 @@
+# 브랜드차트 — 가비아 웹호스팅 (Apache). Cloudflare Pages 의 주소 규칙·_redirects·functions 를 옮긴 것.
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset utf-8
+AddType image/webp .webp
+AddType font/woff2 .woff2
+AddType image/svg+xml .svg
+
+# 없는 주소·막힌 폴더는 같은 안내 페이지 (가비아 기본 오류 페이지로 넘기지 않는다)
+ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# www → 루트 도메인
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+
+# 설정·PDF 원본 폴더는 열지 않는다
+RewriteRule ^_private(/|$) - [F,L]
+
+# PDF 메일 신청 API, 메일 속 서명 링크
+RewriteRule ^api/pdf-request/?$ api/pdf-request.php [L]
+RewriteRule ^files/(.+)$ download.php?f=$1 [L,QSA]
+
+# 예전 주소
+RewriteRule ^perspective(\.html)?$ / [R=301,L]
+
+# 주소창의 .html 은 떼어 낸다 (/report.html → /report, /en/index.html → /en/)
+RewriteCond %{THE_REQUEST} \s/+((?:[^?\s]*/)?)index\.html[\s?]
+RewriteRule ^ /%1 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)\.html[\s?]
+RewriteRule ^ /%1 [R=301,L]
+
+# .html 없는 주소 → 같은 이름의 .html 파일
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+</IfModule>
+
+# brandchart.com 이 아닌 주소(brandchart.gabia.io 등)는 검색에 올리지 않는다
+<IfModule mod_setenvif.c>
+SetEnvIfNoCase Host ^brandchart\.com(:\d+)?$ BC_MAIN
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Robots-Tag "noindex" env=!BC_MAIN
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(css|js|woff2?|webp|jpg|png|svg|ico)$">
+  Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+</IfModule>

@@ -18,19 +18,25 @@ T = {
             brands_label='브랜드와 역할',
             brands=[('bc','브랜드차트','브랜드 리포트','publications.html'),('ic','아이코닉브랜드','브랜드컨설팅','contact.html?topic=project'),('us','언바운드스쿨','브랜드 수업','school.html')],
             privacy='개인정보 처리방침', trademark='UnboundOrigin, BRANDCHART는 언바운드오리진(주)의 등록상표입니다.', operator='운영법인',
-            desc='{title} — 브랜드를 새롭게 봅니다. BrandChart.', locale='ko_KR'),
+            desc='{title} — 브랜드를 새롭게 봅니다. 브랜드차트(BrandChart).', locale='ko_KR', site='브랜드차트',
+            home_title='브랜드차트 BrandChart — 브랜드를 새롭게 봅니다',
+            home_desc='브랜드차트(BrandChart)는 언바운드오리진이 발행하는 브랜드 리포트입니다. 기업과 도시, 문화의 브랜드를 새로운 관점으로 보고, 데이터에서 찾은 차이와 연결을 나눕니다.'),
  'en': dict(nav=[('publications.html','Reports'),('school.html','Courses'),('about.html','About')], contact='Contact', skip='Skip to content',
             home_label='BrandChart home', main_menu='Main menu', mobile_menu='Mobile menu', menu='Menu', footer_menu='Footer menu', home='Home',
             brands_label='Brands and roles',
             brands=[('bc','BrandChart','Brand reports','publications.html'),('ic','Iconicbrand','Brand consulting','contact.html?topic=project'),('us','UnboundSchool','Brand courses','school.html')],
             privacy='Privacy Policy', trademark='UnboundOrigin and BRANDCHART are registered trademarks of UnboundOrigin Co., Ltd.', operator='Operated by',
-            desc='{title} — Seeing brands in a new light. BrandChart.', locale='en_US'),
+            desc='{title} — Seeing brands in a new light. BrandChart.', locale='en_US', site='BrandChart',
+            home_title='BrandChart — Seeing brands in a new light',
+            home_desc='BrandChart is a brand report published by UnboundOrigin. We look at brands in business, cities and culture from new perspectives, and share the differences and connections we find in data.'),
  'zh': dict(nav=[('publications.html','报告'),('school.html','课程'),('about.html','关于我们')], contact='联系我们', skip='跳到正文',
             home_label='BrandChart首页', main_menu='主菜单', mobile_menu='移动端菜单', menu='菜单', footer_menu='页脚菜单', home='首页',
             brands_label='品牌与角色',
             brands=[('bc','BrandChart','品牌报告','publications.html'),('ic','Iconicbrand','品牌咨询','contact.html?topic=project'),('us','UnboundSchool','品牌课程','school.html')],
             privacy='隐私政策', trademark='UnboundOrigin、BRANDCHART是UnboundOrigin Co., Ltd.的注册商标。', operator='运营公司',
-            desc='{title} — 以新视角看品牌。BrandChart。', locale='zh_CN'),
+            desc='{title} — 以新视角看品牌。BrandChart。', locale='zh_CN', site='BrandChart',
+            home_title='BrandChart — 以新视角看品牌',
+            home_desc='BrandChart是UnboundOrigin发行的品牌报告。我们以新的视角观察企业、城市与文化中的品牌，用数据分享我们发现的差异与联系。'),
 }
 LANGS = [('ko','KO','한국어'),('en','EN','English'),('zh','中文','中文')]   # 언어 전환 메뉴 순서
 HTML_LANG = {'ko':'ko','en':'en','zh':'zh-Hans'}                           # <html lang>·hreflang 값
@@ -102,19 +108,34 @@ pages = {
 }
 def esc(t):
     return t.replace('&','&amp;').replace('"','&quot;').replace('<','&lt;').replace('>','&gt;')
+def jsonld(lang):                                              # 홈 전용: 구글 사이트 이름·조직 정보
+    t = T[lang]; home = url_of('index.html', lang)
+    data = {'@context':'https://schema.org','@graph':[
+        {'@type':'WebSite','@id':home+'#website','url':home,'name':t['site'],
+         'alternateName':[n for n in ['브랜드차트','BrandChart','BRANDCHART'] if n != t['site']],'inLanguage':HTML_LANG[lang],
+         'publisher':{'@id':SITE+'/#organization'}},
+        {'@type':'Organization','@id':SITE+'/#organization','name':'브랜드차트','alternateName':['BrandChart','BRANDCHART'],'url':SITE+'/',
+         'logo':SITE+'/assets/brandchart-logo-512.png','email':'contact@iconicbrand.com',
+         'parentOrganization':{'@type':'Organization','name':'UnboundOrigin Co., Ltd.','alternateName':'언바운드오리진'}}]}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, separators=(',',':')) + '</script>'
 def seo(filename,title,desc,image,lang):
     url = url_of(filename, lang)
     alt = ''
     if filename != 'perspective.html':
         alt = (''.join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{url_of(filename,l)}">' for l,_,_ in LANGS) +
                f'<link rel="alternate" hreflang="x-default" href="{url_of(filename,"ko")}">')
-    return (f'<link rel="canonical" href="{url}">{alt}<meta property="og:type" content="website"><meta property="og:site_name" content="BrandChart"><meta property="og:locale" content="{T[lang]["locale"]}">'
-            f'<meta property="og:title" content="{esc(title)} — BrandChart"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
-            f'<meta property="og:image" content="{SITE}/{image}"><meta name="twitter:card" content="summary_large_image">')
+    icons = (f'<link rel="icon" href="{P(lang)}favicon.svg" type="image/svg+xml"><link rel="icon" href="{P(lang)}favicon-48.png" sizes="48x48" type="image/png">'
+             f'<link rel="apple-touch-icon" href="{P(lang)}apple-touch-icon.png">')
+    return (f'<link rel="canonical" href="{url}">{alt}{icons}<meta property="og:type" content="website"><meta property="og:site_name" content="{T[lang]["site"]}"><meta property="og:locale" content="{T[lang]["locale"]}">'
+            f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
+            f'<meta property="og:image" content="{SITE}/{image}"><meta name="twitter:card" content="summary_large_image">'
+            + (jsonld(lang) if filename == 'index.html' else ''))
 
 def build(filename,title,body,css,js,desc=None,image='assets/report-preview.jpg',lang='ko'):
     p = P(lang)
-    desc = desc or T[lang]['desc'].format(title=title)
+    is_home = filename in ('index.html','perspective.html')
+    desc = desc or (T[lang]['home_desc'] if is_home else T[lang]['desc'].format(title=title))
+    title = T[lang]['home_title'] if is_home else f'{title} — {T[lang]["site"]}' 
     extra=''.join(f'<link rel="stylesheet" href="{p}{c}">\n' for c in css.split())+(f'<script src="{p}{js}" defer></script>\n' if js else '')
     page_header = header(filename, lang) if filename != 'relationship.html' else f'<a class="skip-link" href="#main">{T[lang]["skip"]}</a>'
     page_footer = footer(lang) if filename != 'relationship.html' else ''
@@ -124,7 +145,7 @@ def build(filename,title,body,css,js,desc=None,image='assets/report-preview.jpg'
         page_footer = page_footer.replace('class="site-footer"', 'class="site-footer site-footer--about"')
     page_script = f'<script src="{p}perspective.js" defer></script>' if filename != 'relationship.html' else ''
     html=f'''<!doctype html>
-<html lang="{HTML_LANG[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{esc(desc)}"><title>{esc(title)} — BrandChart</title>{seo(filename,title,desc,image,lang)}<link rel="preload" href="{p}assets/WantedSansVariable.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{p}perspective.css"><link rel="stylesheet" href="{p}interior.css"><link rel="stylesheet" href="{p}brand-v42.css"><link rel="stylesheet" href="{p}pdf-request.css"><script src="{p}pdf-request.js" defer></script>{page_script}{extra}</head><body>{page_header}\n{body}\n{page_footer}</body></html>'''
+<html lang="{HTML_LANG[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="{esc(desc)}"><title>{esc(title)}</title>{seo(filename,title,desc,image,lang)}<link rel="preload" href="{p}assets/WantedSansVariable.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{p}perspective.css"><link rel="stylesheet" href="{p}interior.css"><link rel="stylesheet" href="{p}brand-v42.css"><link rel="stylesheet" href="{p}pdf-request.css"><script src="{p}pdf-request.js" defer></script>{page_script}{extra}</head><body>{page_header}\n{body}\n{page_footer}</body></html>'''
     out = dist if lang == 'ko' else dist / lang
     out.mkdir(exist_ok=True)
     (out/filename).write_text(html)
