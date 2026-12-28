@@ -40,17 +40,17 @@ $N = bc_esc($name); $E = bc_esc($email);
 if ($lang === 'zh') {
   $L = ['subject' => "[BrandChart] $title", 'hello' => "{$N}，您好！这是您申请的PDF。", 'button' => '下载PDF',
         'until' => "链接在{$until}之前有效。引用时请注明BrandChart及原始资料来源。",
-        'foot' => "Turn to Why. · BrandChart<br>$origin<br>由于有人使用 $E 申请了PDF，我们向您发送了这封邮件。如果不是您本人申请，请忽略本邮件。",
+        'foot' => "Turn to Why. · BrandChart<br>$origin · UnboundOrigin Co., Ltd. · contact@iconicbrand.com<br>由于有人使用 $E 申请了PDF，我们向您发送了这封邮件。如果不是您本人申请，请忽略本邮件。",
         'text' => "$title\n\n{$name}，您好！这是您申请的PDF。\n\n下载PDF：$link\n\n链接在{$until}之前有效。\n\nBrandChart · $origin"];
 } elseif ($lang === 'en') {
   $L = ['subject' => "[BRANDCHART] $title", 'hello' => "Hello $N, here is the PDF you requested.", 'button' => 'Download the PDF',
         'until' => "The link stays open until $until. When citing, please credit BRANDCHART and the original sources.",
-        'foot' => "Turn to Why. · BrandChart<br>$origin<br>You received this email because a PDF was requested for $E. If you did not request it, please ignore this email.",
+        'foot' => "Turn to Why. · BrandChart<br>$origin · UnboundOrigin Co., Ltd. · contact@iconicbrand.com<br>You received this email because a PDF was requested for $E. If you did not request it, please ignore this email.",
         'text' => "$title\n\nHello $name, here is the PDF you requested.\n\nDownload the PDF: $link\n\nThe link stays open until $until.\n\nBrandChart · $origin"];
 } else {
   $L = ['subject' => "[브랜드차트] $title", 'hello' => "{$N}님, 신청하신 PDF를 보내드립니다.", 'button' => 'PDF 내려받기',
         'until' => "링크는 {$until}까지 열 수 있습니다. 인용할 때는 브랜드차트와 원출처를 함께 적어 주세요.",
-        'foot' => "Turn to Why. · 브랜드차트<br>$origin<br>이 메일은 $E 주소로 PDF를 신청하셔서 보내드렸습니다. 신청하지 않으셨다면 이 메일을 무시해 주세요.",
+        'foot' => "Turn to Why. · 브랜드차트<br>$origin · 언바운드오리진(주) · contact@iconicbrand.com<br>이 메일은 $E 주소로 PDF를 신청하셔서 보내드렸습니다. 신청하지 않으셨다면 이 메일을 무시해 주세요.",
         'text' => "$title\n\n{$name}님, 신청하신 PDF를 보내드립니다.\n\nPDF 내려받기: $link\n\n링크는 {$until}까지 열 수 있습니다.\n\n브랜드차트 · $origin"];
 }
 $T = bc_esc($title); $H = bc_esc($link);
@@ -65,8 +65,26 @@ $html = <<<HTML
 </div>
 HTML;
 
+// 1) 신청자 메일: Resend 로 brandchart.com 주소에서 보낸다 (SPF·DKIM 인증 → 스팸함 방지)
+$sent = false;
+if (!empty($CONF['RESEND_API_KEY'])) {
+  $mail = ['from' => $CONF['MAIL_FROM'], 'to' => [$email], 'subject' => $L['subject'], 'html' => $html, 'text' => $L['text']];
+  if (!empty($CONF['MAIL_REPLY_TO'])) $mail['reply_to'] = $CONF['MAIL_REPLY_TO'];
+  $ch = curl_init(!empty($CONF['RESEND_URL']) ? $CONF['RESEND_URL'] : 'https://api.resend.com/emails');
+  curl_setopt_array($ch, [
+    CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode($mail, JSON_UNESCAPED_UNICODE),
+    CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'Authorization: Bearer ' . $CONF['RESEND_API_KEY']],
+    CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20,
+  ]);
+  $r = curl_exec($ch); $st = curl_getinfo($ch, CURLINFO_RESPONSE_CODE); curl_close($ch);
+  $j = json_decode((string)$r, true);
+  $sent = $r !== false && $st < 300 && !empty($j['id']);
+  if (!$sent) error_log("brandchart pdf-request: resend $st " . substr((string)$r, 0, 300));
+}
+
+// 2) Apps Script: 시트 기록 + 담당자 알림. Resend 로 못 보냈으면 Gmail 로 대신 보낸다 (sendMail)
 $payload = json_encode([
-  'key' => $CONF['APPS_SCRIPT_KEY'], 'doc' => $key, 'docTitle' => $doc['title'], 'lang' => $lang,
+  'key' => $CONF['APPS_SCRIPT_KEY'], 'doc' => $key, 'docTitle' => $doc['title'], 'lang' => $lang, 'sendMail' => !$sent,
   'name' => $name, 'email' => $email, 'company' => $company, 'position' => $position, 'news' => $news,
   'page' => bc_clean(isset($data['page']) ? $data['page'] : '', 200),
   'subject' => $L['subject'], 'html' => $html, 'text' => $L['text'],
@@ -85,6 +103,6 @@ curl_close($ch);
 $out = json_decode((string)$res, true);
 if ($res === false || $status >= 400 || empty($out['ok'])) {
   error_log("brandchart pdf-request: apps script $status $err " . substr((string)$res, 0, 300));
-  bc_json(['ok' => false, 'reason' => 'send_failed'], 502);
+  if (!$sent) bc_json(['ok' => false, 'reason' => 'send_failed'], 502);   // 메일이 이미 나갔으면 신청자에게는 성공으로 알린다
 }
 bc_json(['ok' => true]);

@@ -13,6 +13,7 @@
  * 4. 배포 → 새 배포 → 유형 "웹 앱", 실행 사용자 "나", 액세스 "모든 사용자" → 배포 → 권한 허용.
  * 5. 나온 웹 앱 URL(…/exec)을 사이트의 APPS_SCRIPT_URL 로 넣는다.
  * 코드를 고친 뒤에는 배포 관리 → 수정 → 새 버전으로 다시 배포해야 반영된다.
+ * 신청자 메일은 사이트(가비아 PHP)가 Resend 로 보낸다. 그게 실패했을 때만 sendMail=true 로 와서 여기서 Gmail 로 보낸다.
  */
 const SHEET_NAME = 'PDF 신청';
 const HEADER = ['신청 시각', '문서', '이름', '이메일', '회사', '직책', '소식 받기 동의', '신청한 페이지'];
@@ -37,7 +38,7 @@ function doPost(e) {
   const opts = { htmlBody: p.html, name: props.getProperty('SENDER_NAME') || '브랜드차트' };
   const replyTo = props.getProperty('REPLY_TO');
   if (replyTo) opts.replyTo = replyTo;
-  GmailApp.sendEmail(p.email, p.subject, p.text, opts);
+  if (p.sendMail !== false) GmailApp.sendEmail(p.email, p.subject, p.text, opts);
 
   const notify = props.getProperty('NOTIFY_TO');
   if (notify) {

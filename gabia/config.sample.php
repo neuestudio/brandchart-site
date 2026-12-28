@@ -5,4 +5,7 @@ return [
   'DOWNLOAD_SECRET' => '',                                  // 다운로드 링크 서명용 임의의 긴 문자열
   'APPS_SCRIPT_URL' => '',                                  // https://script.google.com/macros/s/…/exec
   'APPS_SCRIPT_KEY' => '',                                  // Apps Script 스크립트 속성 SHARED_KEY 와 같은 값
+  'RESEND_API_KEY'  => '',                                  // Resend API 키 (re_…). 비워 두면 Apps Script(Gmail)가 메일을 보낸다
+  'MAIL_FROM'       => '브랜드차트 <no-reply@brandchart.com>',
+  'MAIL_REPLY_TO'   => 'contact@iconicbrand.com',
 ];

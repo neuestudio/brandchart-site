@@ -5,7 +5,8 @@ if (!defined('BC')) { http_response_code(403); exit; }
 ini_set('display_errors', '0');   // 오류 내용(서버 경로 등)을 화면에 내보내지 않는다
 date_default_timezone_set('Asia/Seoul');
 // config.php 가 아직 없으면 빈 값 → PDF 신청은 not_configured, 다운로드는 403
-$CONF = array_merge(['SITE_ORIGIN' => 'https://brandchart.com', 'DOWNLOAD_SECRET' => '', 'APPS_SCRIPT_URL' => '', 'APPS_SCRIPT_KEY' => ''],
+$CONF = array_merge(['SITE_ORIGIN' => 'https://brandchart.com', 'DOWNLOAD_SECRET' => '', 'APPS_SCRIPT_URL' => '', 'APPS_SCRIPT_KEY' => '',
+  'RESEND_API_KEY' => '', 'MAIL_FROM' => '브랜드차트 <no-reply@brandchart.com>', 'MAIL_REPLY_TO' => 'contact@iconicbrand.com'],
   is_file(__DIR__ . '/config.php') ? (array)(require __DIR__ . '/config.php') : []);
 $DOCS = json_decode(file_get_contents(__DIR__ . '/docs.json'), true);
 define('LINK_DAYS', 7);
