@@ -118,6 +118,14 @@ def jsonld(lang):                                              # 홈 전용: 구
          'logo':SITE+'/assets/brandchart-logo-512.png','email':'contact@iconicbrand.com',
          'parentOrganization':{'@type':'Organization','name':'UnboundOrigin Co., Ltd.','alternateName':'언바운드오리진'}}]}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, separators=(',',':')) + '</script>'
+GA_ID = 'G-WMFDCSJPC4'
+# 구글 애널리틱스: 실제 주소(brandchart.com)에서만 불러온다 — 미리보기·brandchart.gabia.io·로컬 방문은 집계하지 않는다
+GA = ("<script>if(location.hostname==='brandchart.com'){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};"
+      f"gtag('js',new Date());gtag('config','{GA_ID}');var g=document.createElement('script');g.async=true;"
+      f"g.src='https://www.googletagmanager.com/gtag/js?id={GA_ID}';document.head.appendChild(g)}}</script>")
+
+NAVER = '<meta name="naver-site-verification" content="9f063dbe350b8fc8316e7ecd48d6e46553c9c44b">'   # 네이버 서치어드바이저 소유 확인
+
 def seo(filename,title,desc,image,lang):
     url = url_of(filename, lang)
     alt = ''
@@ -126,7 +134,7 @@ def seo(filename,title,desc,image,lang):
                f'<link rel="alternate" hreflang="x-default" href="{url_of(filename,"ko")}">')
     icons = (f'<link rel="icon" href="{P(lang)}favicon.svg" type="image/svg+xml"><link rel="icon" href="{P(lang)}favicon-48.png" sizes="48x48" type="image/png">'
              f'<link rel="apple-touch-icon" href="{P(lang)}apple-touch-icon.png">')
-    return (f'<link rel="canonical" href="{url}">{alt}{icons}<meta property="og:type" content="website"><meta property="og:site_name" content="{T[lang]["site"]}"><meta property="og:locale" content="{T[lang]["locale"]}">'
+    return (GA + NAVER + f'<link rel="canonical" href="{url}">{alt}{icons}<meta property="og:type" content="website"><meta property="og:site_name" content="{T[lang]["site"]}"><meta property="og:locale" content="{T[lang]["locale"]}">'
             f'<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
             f'<meta property="og:image" content="{SITE}/{image}"><meta name="twitter:card" content="summary_large_image">'
             + (jsonld(lang) if filename == 'index.html' else ''))

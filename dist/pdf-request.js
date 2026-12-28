@@ -125,6 +125,7 @@
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
+        if (window.gtag) gtag('event', 'generate_lead', { pdf_doc: fd.get('doc') || '', page_lang: lang });
         say(S.sent(fd.get('email')), 'ok');
         submit.hidden = true;
         form.querySelectorAll('input').forEach((i) => { i.disabled = true; });
