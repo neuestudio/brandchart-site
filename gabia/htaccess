@@ -18,6 +18,12 @@ RewriteBase /
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
+# brandchart.com 은 항상 https 로
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{HTTP_HOST} ^brandchart\.com$ [NC]
+RewriteRule ^(.*)$ https://brandchart.com/$1 [R=301,L]
+
 # 설정·PDF 원본 폴더는 열지 않는다
 RewriteRule ^_private(/|$) - [F,L]
 
