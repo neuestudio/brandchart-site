@@ -20,7 +20,7 @@ T = {
             privacy='개인정보 처리방침', trademark='UnboundOrigin, BRANDCHART는 언바운드오리진(주)의 등록상표입니다.', operator='운영법인',
             desc='{title} — 브랜드를 새롭게 봅니다. 브랜드차트(BrandChart).', locale='ko_KR', site='브랜드차트',
             home_title='브랜드차트 BrandChart — 브랜드를 새롭게 봅니다',
-            home_desc='브랜드차트(BrandChart)는 언바운드오리진이 발행하는 브랜드 리포트입니다. 기업과 도시, 문화의 브랜드를 새로운 관점으로 보고, 데이터에서 찾은 차이와 연결을 나눕니다.'),
+            home_desc='브랜드차트는 기업·도시·문화의 브랜드를 새로운 관점으로 읽고, 데이터에서 찾은 차이와 연결을 나누는 브랜드 리포트입니다.'),
  'en': dict(nav=[('publications.html','Reports'),('school.html','Courses'),('about.html','About')], contact='Contact', skip='Skip to content',
             home_label='BrandChart home', main_menu='Main menu', mobile_menu='Mobile menu', menu='Menu', footer_menu='Footer menu', home='Home',
             brands_label='Brands and roles',
