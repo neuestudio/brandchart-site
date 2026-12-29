@@ -11,8 +11,8 @@
   };
   const zh = {
     project: {role:'Iconicbrand · 品牌咨询', heading:'想换个角度\n看看您的品牌吗？', description:'从您现在想到的事情开始，随意聊聊就好。', subject:'[Iconicbrand] 品牌咨询', body:'公司或机构名称：\n联系人：\n项目背景与课题：\n预计时间：\n'},
-    education: {role:'UnboundSchool · 品牌课程', heading:'学什么，\n我们一起来定。', description:'请告诉我们感兴趣的主题、参训对象与人数，以及希望的时间。我们会根据目的与日程，与您一起确定课程内容。', subject:'[UnboundSchool] 讲座·工作坊咨询', body:'公司或机构名称：\n联系人：\n感兴趣的主题：\n参训对象与人数：\n希望的时间与地点：\n'},
-    publication: {role:'BrandChart · 品牌报告', heading:'一起分享\n新的视角。', description:'如对报告有疑问、希望引用或使用，或有内容方面的提议，欢迎告诉我们。写明相关报告与页码，会更便于我们回复。', subject:'[BrandChart] 报告·内容咨询', body:'姓名与所属机构：\n相关报告与页码：\n咨询内容：\n'}
+    education: {role:'UnboundSchool · 品牌课程', heading:'学什么，\n我们一起来定。', description:'请告诉我们感兴趣的主题、参训对象与人数，以及希望的时间。我们会根据目的与日程，与您一起确定课程内容。', subject:'[UnboundSchool] 讲座 · 工作坊咨询', body:'公司或机构名称：\n联系人：\n感兴趣的主题：\n参训对象与人数：\n希望的时间与地点：\n'},
+    publication: {role:'BrandChart · 品牌报告', heading:'一起分享\n新的视角。', description:'如对报告有疑问、希望引用或使用，或有内容方面的提议，欢迎告诉我们。写明相关报告与页码，会更便于我们回复。', subject:'[BrandChart] 报告 · 内容咨询', body:'姓名与所属机构：\n相关报告与页码：\n咨询内容：\n'}
   };
   const lang = document.documentElement.lang.startsWith('zh') ? 'zh' : document.documentElement.lang === 'en' ? 'en' : 'ko';
   const isEn = lang === 'en';
