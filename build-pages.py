@@ -20,7 +20,7 @@ T = {
             privacy='개인정보 처리방침', trademark='UnboundOrigin, BRANDCHART는 언바운드오리진(주)의 등록상표입니다.', operator='운영법인',
             desc='{title} — 브랜드를 새롭게 봅니다. 브랜드차트(BrandChart).', locale='ko_KR', site='브랜드차트',
             home_title='브랜드차트 BrandChart — 브랜드를 새롭게 봅니다',
-            home_desc='브랜드차트는 기업·도시·문화의 브랜드를 새로운 관점으로 읽고, 데이터에서 찾은 차이와 연결을 나누는 브랜드 리포트입니다.'),
+            home_desc='브랜드차트는 기업 · 도시 · 문화의 브랜드를 새로운 관점으로 읽고, 데이터에서 찾은 차이와 연결을 나누는 브랜드 리포트입니다.'),
  'en': dict(nav=[('publications.html','Reports'),('school.html','Courses'),('about.html','About')], contact='Contact', skip='Skip to content',
             home_label='BrandChart home', main_menu='Main menu', mobile_menu='Mobile menu', menu='Menu', footer_menu='Footer menu', home='Home',
             brands_label='Brands and roles',
@@ -163,7 +163,7 @@ def build(filename,title,body,css,js,desc=None,image='assets/report-preview.jpg'
 Q = {
  'ko': dict(file='charts.json', back='이번 호의 질문', issue='브랜드차트 No.01', answer='차트가 보여주는 것', chart='차트', zoom='차트 크게 보기, 새 창',
             pdf='PDF 받기 · {page}쪽', pdfkey='brandchart-01', notes='분석 조건과 한계', sources='자료 출처', newwin=' 새 창',
-            credit='재구성·계산: 브랜드차트. 인용할 때는 브랜드차트·원출처·조건을 함께 적어 주세요.', pager='이전·다음 질문', prev='이전 질문 {id}', next='다음 질문 {id}',
+            credit='재구성 · 계산: 브랜드차트. 인용할 때는 브랜드차트 · 원출처 · 조건을 함께 적어 주세요.', pager='이전 · 다음 질문', prev='이전 질문 {id}', next='다음 질문 {id}',
             view='차트와 출처 보기', img=''),
  'en': dict(file='charts-en.json', back='Questions in this issue', issue='BrandChart No.01', answer='What the chart shows', chart='Chart', zoom='Open the chart at full size, new window',
             pdf='Get the PDF · p. {page}', pdfkey='brandchart-01-en', notes='Conditions and limitations', sources='Sources', newwin=' new window',
