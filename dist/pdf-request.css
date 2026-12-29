@@ -56,9 +56,8 @@ body.pdf-open{overflow:hidden}
 
 /* 중문 /zh/ — 본문 글꼴(Wanted Sans)에 한자가 없어 시스템 간체 글꼴로 넘긴다. Wanted Sans는 라틴 범위만 쓰고(BC Latin), 전각 부호 ，？“” 는 중문 글꼴이 그린다.
    keep-all은 한자 사이 줄바꿈을 막아 넘치므로 끄고, 한글용 좁은 자간도 푼다. 히어로의 영문 Turn to Why.만 원래 자간. */
-@font-face{font-family:'BC Latin';src:url('assets/WantedSansVariable.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-024F,U+2000-2017,U+2020-206F,U+20AC,U+2122,U+2190-21FF}
+@font-face{font-family:'BC Latin';src:url('assets/WantedSansVariable.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-024F,U+2000-2019,U+2020-206F,U+20AC,U+2122,U+2190-21FF}
 html[lang^=zh] body{font-family:'BC Latin',"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif}
-html[lang^=zh] *{word-break:normal!important;line-break:strict;letter-spacing:0!important}
-html[lang^=zh] .hero h1,html[lang^=zh] .why-line{letter-spacing:-.075em!important}
-html[lang^=zh] .lang-switch,html[lang^=zh] .section-kicker span:last-child{letter-spacing:.03em!important}
+/* 자간은 한국어·영어 페이지와 같은 값을 그대로 쓴다 — 영문 단어·문장이 세 언어에서 똑같이 보이도록 */
+html[lang^=zh] *{word-break:normal!important;line-break:strict}
 html[lang^=zh] .hand-note{font-family:"Kaiti SC","STKaiti","KaiTi",serif}
